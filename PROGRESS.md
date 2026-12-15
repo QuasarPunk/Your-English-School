@@ -1,4 +1,4 @@
-# Your English School · v0.1.0 recovery log
+# Your English School · v0.1.1 recovery log
 
 Read the latest entry first. Work locally in this checkout. No remote publishing or push.
 
@@ -46,3 +46,17 @@ Read the latest entry first. Work locally in this checkout. No remote publishing
 - node scripts/validate-content.mjs verified 180 activities (171 automatic, 9 self-assessed), 12 passages and 25 cards. node --test passed 13/13. python tests/browser.py passed in Edge, including simulated expiry on reload, no console errors. Local QA server stopped.
 - Known limits: draft pedagogical levels, finite answer matching, one active session, wall-clock duration, localStorage capacity, single-tab writes. No other browser engines verified. MIT pending owner confirmation.
 - Next: independent teaching review of variants and CEFR calibration before release. Keep IDs stable. No remote actions without owner authorisation.
+
+## v0.1.1 — Colorful Learning Experience · Visual implementation
+- Updated base, component, learning and responsive CSS, UI helpers, dashboard, config, library, session, settings, app theme and version. Added original flight and activity SVG art. Dark default, saved Light mapped to Daylight.
+- Original repository clean. Read README, AGENTS, progress log and styles. Font network request unavailable, using local font stack. No engine, content or storage format changes.
+- Next: check all routes, responsive layouts, interaction states, real captures and regressions.
+
+## v0.1.1 — Colorful Learning Experience · Visual QA
+- Inspected all seven routes and two live exercises in Edge. Replaced browser confirmations with accessible native HTML dialogs in src/components/confirm.js. Removed sticky filter panel overlap. Updated tests/browser.py for cancellation and approval.
+- Added tests/visual.py and four actual Edge captures in assets/images. Checked both themes, 320/390/683/1024/1366 widths, CSS zoom 200%, surface colors and computed text contrast. Corrected low contrast on Delete progress and View progress. Body 18px, desktop prompts 24px and options 20px.
+- Updated README and changelog. Remaining verification: final Node and browser regression run. Local fonts vary by device. CSS zoom and computed colors are partial accessibility checks.
+
+## v0.1.1 — Final verification
+- Content validation passed for 180 questions, 12 readings and 25 lessons. All 13 Node tests passed. Edge browser.py and visual.py passed, including confirmation cancellation, backup round trip, timer expiry, keyboard and layout checks. No observed console errors.
+- No outstanding implementation blocker. No commit or deployment. Next suggested check: manual accessibility testing on other browser engines and real mobile devices.

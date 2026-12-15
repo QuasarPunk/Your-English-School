@@ -15,7 +15,9 @@ def exercise(page, base):
     page.set_default_timeout(5000)
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
-    page.on("dialog", lambda d: d.accept())
+    def approve():
+        page.click('dialog [value="confirm"]')
+        page.wait_for_selector("dialog", state="detached")
     page.goto(base)
     page.wait_for_selector("#quick")
     def go(route):
@@ -26,7 +28,10 @@ def exercise(page, base):
     def choose(format_name):
         page.locator("details").last.locator("summary").click()
         page.locator('input[value="'+format_name+'"]').check()
+        replacing = (state() or {}).get("active")
         page.locator("form .primary").click()
+        if replacing:
+            approve()
         page.wait_for_selector("[data-jump]")
     for width in (1440, 390, 320):
         page.set_viewport_size({"width": width, "height": 850})
@@ -61,6 +66,11 @@ def exercise(page, base):
     page.click("#prev")
     assert page.is_checked('[value="a"]')
     page.click("#finish")
+    page.keyboard.press("Escape")
+    page.wait_for_selector("dialog", state="detached")
+    assert state()["active"]["mode"] == "Exam"
+    page.click("#finish")
+    approve()
     page.wait_for_selector("h1:text('Exam results')")
     assert "Exam score" in page.inner_text("main")
     go("exams")
@@ -105,8 +115,10 @@ def exercise(page, base):
     saved = download.value.path().read_bytes()
     assert json.loads(saved) == state()
     page.click("#reset")
+    approve()
     assert not state()["history"]
     page.set_input_files('[type=file]', {"name":"backup.json","mimeType":"application/json","buffer":saved})
+    approve()
     page.wait_for_selector("output:text('Backup restored')")
     assert state() == json.loads(saved)
     go("library")

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 — Colorful Learning Experience
+
+- Made dark petroleum blue the default and mapped existing Light preferences to a solid Daylight palette.
+- Added an original aviator illustration, activity artwork, topic icons and five dashboard shortcuts.
+- Enlarged the typography, answer targets and progress bars. Added tactile controls, explicit feedback icons, visible keyboard focus and reduced-motion support.
+- Restyled study sessions, reading, writing, library, review, progress, settings and confirmations. Kept the grading engine, question banks and storage schema unchanged.
+- Added Edge checks for responsive layouts, text contrast, bright surfaces, keyboard selection and confirmation cancellation. Refreshed the screenshot gallery.
+
 ## 0.1.0 · Local MVP
 
 - Added a static English study interface with light and dark themes, filtered practice, exams, quick challenges and review.

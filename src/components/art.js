@@ -1,0 +1,9 @@
+// Original two-tone learning activity illustrations.
+const shapes={
+  practice:`<g transform="rotate(39 36 36)"><rect x="23" y="3" width="26" height="54" rx="7" fill="var(--coral)"/><path fill="var(--yellow)" d="M23 18h26v32L36 68 23 50z"/><path fill="var(--gold)" d="M39 18h10v32L36 68z"/><path fill="var(--sand)" d="M23 50l7-3 6 4 7-4 6 3-13 18z"/><path fill="var(--deep)" d="M30 60h12l-6 8z"/><path fill="var(--ice)" d="M23 14h26v7H23z"/></g>`,
+  exams:`<g transform="rotate(9 36 36)"><rect x="11" y="9" width="50" height="59" rx="8" fill="var(--gold)"/><rect x="16" y="12" width="40" height="50" rx="4" fill="var(--ice)"/><path stroke="var(--blue)" stroke-width="4" d="M23 27h26M23 36h16"/><rect x="24" y="4" width="24" height="13" rx="5" fill="var(--deep)"/></g><circle cx="51" cy="50" r="17" fill="var(--green)"/><path d="m43 50 6 6 11-13" fill="none" stroke="var(--deep)" stroke-width="5"/>`,
+  review:`<path fill="var(--yellow)" d="M11 34a27 27 0 1 1 2 16l10-5a16 16 0 1 0-1-11h10L16 50 1 34z"/><circle fill="var(--ice)" cx="39" cy="37" r="13"/><path d="m35 33 8 8m0-8-8 8" stroke="var(--orange)" stroke-width="5"/>`,
+  library:`<path fill="var(--deep)" d="M3 16h66v46H3z"/><path fill="var(--ice)" d="M7 10q17-3 29 7v42Q23 51 7 54z"/><path fill="var(--lilac)" d="M65 10q-17-3-29 7v42q13-8 29-5z"/><path fill="var(--coral)" d="M47 12l11-2v27l-6-5-5 5z"/><path stroke="var(--purple)" stroke-width="4" d="M14 24l14 3m-14 7 14 3"/>`,
+  progress:`<rect x="7" y="42" width="15" height="23" rx="4" fill="var(--ice)"/><rect x="28" y="30" width="15" height="35" rx="4" fill="var(--mint)"/><rect x="49" y="14" width="15" height="51" rx="4" fill="var(--yellow)"/><path d="M18 2q2 11 13 13-11 2-13 13Q16 17 5 15 16 13 18 2" fill="var(--yellow)"/>`
+}
+export const art=name=>`<svg class="art" viewBox="0 0 72 72" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[name]}</svg>`

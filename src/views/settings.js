@@ -1,3 +1,4 @@
+import {confirmAction} from '../components/confirm.js'
 import {select} from '../components/ui.js'
 import {counts,defaults} from '../config/settings.js'
 import {encode,decode} from '../core/storage.js'
@@ -7,7 +8,7 @@ export function settings(root,state,data,commit){
   root.innerHTML=`<div class="study"><h1>Settings</h1>
   <form class="card"><h3>Study preferences</h3>
   <label>Explanations <select name="lang"><option value="en">English</option><option value="es" ${p.lang==='es'?'selected':''}>Español</option></select></label>
-  <label>Theme ${select('theme',['Light','Dark'],p.theme)}</label>
+  <label>Theme <select name="theme"><option value="Dark">Dark</option><option value="Light" ${p.theme==='Light'?'selected':''}>Daylight</option></select></label>
   <label>Default level ${select('level',data.taxonomy.level,p.level)}</label>
   <label>Questions ${select('count',counts,p.count)}</label>
   <button class="primary">Save preferences</button></form>
@@ -35,11 +36,11 @@ export function settings(root,state,data,commit){
     if(!file) return
     try{
       const next=decode(await file.text(),data)
-      if(confirm('Replace all current progress and preferences with this backup?')&&commit(next)) report('Backup restored.')
+      if(await confirmAction('Replace all current progress and preferences with this backup?','Restore backup')&&commit(next)) report('Backup restored.')
     }catch{report('Invalid or incompatible backup. Nothing was imported.')}
     e.target.value=''
   }
-  root.querySelector('#reset').onclick=()=>{
-    if(confirm('Permanently delete history, written work and the unfinished session?')&&commit({...defaults(),prefs:p})) report('Progress deleted.')
+  root.querySelector('#reset').onclick=async ()=>{
+    if(await confirmAction('Permanently delete history, written work and the unfinished session?','Delete progress')&&commit({...defaults(),prefs:p})) report('Progress deleted.')
   }
 }

@@ -1,10 +1,12 @@
-import {esc,bar,time,link} from '../components/ui.js'
+import {confirmAction} from '../components/confirm.js'
+import {esc,bar,time,link,icon} from '../components/ui.js'
 import {registry,display,evaluate} from '../exercises/registry.js'
 import {score} from '../core/sessionManager.js'
 export function correction(q,item,lang){
   const result=evaluate(q,item.answer)
   const title=!item.answer?'Unanswered':result===null?'Self-assessment':result?'Correct':'Incorrect'
-  return `<section class="feedback ${result===false?'wrong':''}" role="status"><strong>${title}</strong>
+  const tone=!item.answer||result===null?'neutral':result?'right':'wrong'
+  return `<section class="feedback ${tone}" role="status"><strong>${icon(tone==='neutral'?'library':result?'check':'cross')}${title}</strong>
   <div>Your answer: ${esc(display(q,item.answer))}</div>
   ${q.model?`<p>Model: ${esc(q.model)}</p>${q.criteria.map(c=>'<label><input type="checkbox"> '+esc(c)+'</label>').join('')}`:
   '<div>Accepted: '+q.answers.map(a=>esc(q.parts?a:display(q,a))).join(' / ')+'</div>'}
@@ -37,16 +39,16 @@ export function session(root,s,data,lang,save,render,end){
   const done=i=>exam?!!i.answer:i.checked
   const count=items.filter(done).length
   const jump=n=>{s.pos=n;save();render()}
-  root.innerHTML=`<div class="study"><div class="row"><h2>${mode} · ${pos+1} of ${items.length}</h2><strong id="clock"></strong></div>
-  <small>${count} answered · ${items.length-count} pending</small>${bar(count/items.length*100,'Session progress')}
-  <div class="card"><div class="kicker">${q.level} · ${esc(q.type)}</div>
+  root.innerHTML=`<div class="study exercise ${exam?'exam':'practice'}"><div class="row session-head"><h1>${icon(exam?'exams':'practice')}${mode}</h1><strong id="clock"></strong></div>
+  <div class="row"><b>Question ${pos+1} of ${items.length}</b><small>${count} answered · ${items.length-count} pending</small></div>${bar(count/items.length*100,'Session progress')}
+  <div class="card question"><div class="kicker"><span>${q.level}</span> ${esc(q.type)}</div>
   ${passage(q,data)}<h2>${esc(q.prompt)}</h2>
   <form>${item.checked?correction(q,item,lang):registry.get(q.type).render(q,item.answer,item.order)}
-  <div class="actions"><button type="button" id="prev" ${pos?'':'disabled'}>Previous</button>
-  <button class="primary">${exam||item.checked?last?'Finish':'Next':q.model?'Compare model':'Check answer'}</button>
+  <div class="actions controls"><button type="button" id="prev" ${pos?'':'disabled'}>Previous</button>
+  <button class="primary">${exam||item.checked?last?'Finish':'Next question':q.model?'Compare model':'Check answer'}</button>
   ${exam&&!last?'<button type="button" id="finish">Finish exam</button>':''}</div>
   <div role="alert"></div></form></div>
-  <div class="actions">${items.map((i,n)=>`<button data-jump="${n}" ${pos===n?'aria-current="step"':''} ${!exam&&!i.checked&&n>items.findIndex(x=>!x.checked)&&items.some(x=>!x.checked)?'disabled':''}>${n+1}${done(i)?' ✓':''}</button>`).join('')}</div></div>`
+  <div class="actions steps">${items.map((i,n)=>`<button data-jump="${n}" ${pos===n?'aria-current="step"':''} ${!exam&&!i.checked&&n>items.findIndex(x=>!x.checked)&&items.some(x=>!x.checked)?'disabled':''}>${n+1}${done(i)?' ✓':''}</button>`).join('')}</div></div>`
   const form=root.querySelector('form')
   form.oninput=e=>{
     if(e.target.name!=='answer') return
@@ -68,7 +70,9 @@ export function session(root,s,data,lang,save,render,end){
   })
   root.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>jump(+b.dataset.jump))
   form.querySelector('#prev').onclick=()=>jump(pos-1)
-  const finish=()=>{if(!exam||confirm('Submit this exam? '+items.filter(i=>!done(i)).length+' pending.')) end()}
+  const finish=async ()=>{
+    if(!exam||await confirmAction('Submit this exam? '+items.filter(i=>!done(i)).length+' pending.','Submit exam')) end()
+  }
   if(exam){
     form.noValidate=true
     const button=form.querySelector('#finish')

@@ -1,0 +1,77 @@
+details {padding:0 1.3rem}
+details[open] {padding-bottom:1.35rem;border-color:var(--accent,var(--edge))}
+summary {padding:1rem 0;font-size:1.25rem;line-height:1.4}
+summary::marker {color:var(--accent,var(--sky))}
+summary:hover {color:var(--accent,var(--sky))}
+summary small {font-weight:400;margin-left:.45rem}
+summary svg {color:var(--accent);margin:0 .8rem 0 .25rem}
+.lesson {border-left:7px solid var(--purple)}
+.lesson[open] summary {border-bottom:2px solid var(--line);margin-bottom:1rem}
+.lesson b {color:var(--lilac)}
+.lesson [lang=es] {color:var(--mint)}
+.phonetics p[lang] {font-size:1.25rem;line-height:1.75}
+label {display:block;font-weight:600;margin:.7rem 0}
+select,input:not([type=checkbox],[type=radio]),textarea {display:block;width:100%;margin:.4rem 0 1.15rem}
+select,option,input {color-scheme:dark}
+input::placeholder,textarea::placeholder {color:var(--muted);opacity:1}
+input::file-selector-button {color:var(--ink);font:inherit;border-radius:.65rem;border:2px solid var(--edge);cursor:pointer;margin-right:.65rem}
+textarea {min-height:16rem;resize:vertical;font-size:1.25rem}
+input[type=radio],input[type=checkbox] {appearance:none;width:1.4rem;height:1.4rem;flex:none;margin:0;padding:0;border:2px solid var(--edge);border-radius:.4rem;vertical-align:middle;cursor:pointer}
+input[type=radio] {border-radius:50%}
+input:is([type=checkbox],[type=radio]):checked {background:var(--sky);border-color:var(--sky);box-shadow:inset 0 0 0 4px var(--deep)}
+input[type=checkbox]:checked {box-shadow:none}
+input[type=checkbox]:checked::after {content:"";display:block;width:.35rem;height:.65rem;border:solid var(--deep);border-width:0 3px 3px 0;transform:rotate(45deg);margin:0 auto}
+.option {border:2px solid var(--edge);border-radius:.95rem;padding:.9rem 1rem;cursor:pointer;background:var(--raised);min-height:3.5rem;transition:background-color .15s,border-color .15s,box-shadow .15s}
+.option:hover {border-color:var(--sky)}
+.option:has(:checked),[aria-current=step] {background:var(--selected);border-color:var(--sky);box-shadow:0 3px var(--sky)}
+.chips {display:flex;flex-wrap:wrap;gap:.8rem}
+.chips label {margin:0;font-size:1.075rem}
+.chips svg,.level span {color:var(--yellow);font-weight:800}
+.chips label:nth-child(3n+2) :is(span,svg) {color:var(--mint)}
+.chips label:nth-child(3n) :is(span,svg) {color:var(--lilac)}
+.config .actions {margin:0;gap:1.25rem}
+.config .actions label {margin:0;flex:1 1 10rem}
+.config .actions select,.config .actions input {margin-bottom:0}
+.config .actions:first-child {align-items:end;margin-bottom:1.6rem}
+.config details {background:var(--bg)}
+.pinned {margin-top:1.4rem;border-color:var(--edge)}
+output {font-weight:700}
+.study {max-width:52rem;margin:auto}
+.study form.card+section {margin-top:1.5rem}
+#reset {color:var(--coral);border-color:var(--coral);background:var(--deep)}
+#clock:not(:empty) {background:var(--deep);border-radius:1rem;padding:.35rem .9rem;color:var(--yellow);font-variant-numeric:tabular-nums}
+.session-head {margin-bottom:1rem}
+.session-head h1 {font-size:1.8rem;margin:0}
+progress {appearance:none;display:block;width:100%;height:1rem;margin:.5rem 0 1.25rem;background:var(--deep);border:0;border-radius:1rem;overflow:hidden}
+progress::-webkit-progress-bar {background:var(--deep)}
+progress::-webkit-progress-value {background:var(--accent,var(--green));border-radius:1rem;transition:width .25s}
+progress::-moz-progress-bar {background:var(--accent,var(--green));border-radius:1rem}
+.exercise progress {height:1.25rem;border:2px solid var(--line)}
+.question {padding:clamp(1.1rem,3vw,2rem)}
+.question .kicker {display:flex;align-items:center;gap:.75rem;color:var(--accent)}
+.kicker span {color:var(--ink);background:var(--tone);padding:.3rem .7rem;border-radius:.65rem;letter-spacing:.03em}
+.question h2 {font-size:1.5rem;line-height:1.45;letter-spacing:-.02em;margin:1rem 0 1.3rem}
+.question .option,.question input[name=answer] {font-size:1.25rem}
+.question .option {box-shadow:0 3px var(--deep);margin:.95rem 0}
+.question .option:has(:checked) {box-shadow:0 3px var(--sky)}
+.controls {border-top:2px solid var(--line);padding-top:1.35rem;margin:1.5rem 0 .25rem}
+.controls .primary {text-transform:uppercase;letter-spacing:.025em;margin-left:auto;order:2}
+.steps {justify-content:center;margin-top:1.65rem}
+.steps button {min-width:3rem;min-height:3rem;padding:.45rem}
+blockquote,.feedback,#notice:not(:empty) {background:var(--deep);border-radius:1rem;padding:1.25rem;margin:1rem 0;overflow-wrap:anywhere}
+blockquote {font-size:1.23rem;line-height:1.7;border-left:5px solid var(--accent,var(--turquoise));white-space:pre-wrap}
+.feedback {background:var(--selected);border:2px solid var(--sky);animation:reveal .18s ease-out}
+.feedback.right {background:var(--positive);border-color:var(--green)}
+.feedback.wrong {background:var(--negative);border-color:var(--coral)}
+.feedback strong {display:flex;align-items:center;gap:.6rem;font-size:1.35rem;margin-bottom:.7rem}
+.right strong {color:var(--green)}
+.wrong strong,[role=alert] {color:var(--coral)}
+.feedback div {white-space:pre-wrap}
+.feedback p {margin:.8rem 0 0}
+.empty {text-align:center;padding:2.5rem 1rem}
+.empty .primary {max-width:17rem;margin:auto}
+dialog {width:min(28rem,92%);padding:1.5rem;background:var(--paper);box-shadow:0 5px var(--deep)}
+dialog::backdrop {background:var(--veil)}
+dialog h2 {font-size:1.5rem;margin:0}
+dialog .actions {margin:1.5rem 0 0;justify-content:flex-end}
+@keyframes reveal {from {transform:translateY(5px);opacity:.4}}

@@ -1,23 +1,77 @@
 @import './components.css';
-:root{--blue:#254c91;--navy:#172e53;--sky:#5488cb;--green:#39976a;--amber:#d9a441;--bg:#f5f7fa;--ink:#172033;--paper:white;--muted:#536582;--line:#dce4ef;--hero:#deeeff;--radius:20px;--gap:20px;--font:"Segoe UI",Arial,sans-serif;color-scheme:light}
-:root.dark{color-scheme:dark;--bg:#101b2d;--paper:#192943;--ink:#eff5ff;--muted:#b6c8e2;--line:#364966;--hero:#233f65;--blue:#aacfff;--navy:#edf5ff}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 var(--font)}
-.wrap{width:min(1140px,92%);margin:auto}
-header{background:var(--paper);border-bottom:1px solid var(--line)}
-header .wrap{min-height:82px;gap:16px}
-main.wrap{padding:34px 0;min-height:78vh;outline:none}
-footer{padding:22px 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
-a{color:var(--blue);text-decoration:none}
-h1,h2,h3{color:var(--navy);line-height:1.2;margin:0 0 14px;letter-spacing:-.03em}
-h1{font-size:clamp(2rem,4vw,3rem)}
-h2{margin-top:30px;font-size:1.45rem}
-h3{font-size:1.2rem}
-p{margin:8px 0 18px;color:var(--muted)}
-small,.meta{font-size:.9rem;color:var(--muted)}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.skip:not(:focus){position:absolute;left:-9999px}
-[hidden]{display:none!important}
-@media(max-width:1050px){header .wrap{padding:12px 0;flex-wrap:wrap}header nav{order:3;width:100%;flex-wrap:wrap;justify-content:center}.hero img{max-width:48%}}
-@media(max-width:760px){body .grid,body .stats{grid-template-columns:1fr 1fr}body .hero{padding:24px 22px 0;display:block}body .hero img{display:block;position:static;max-width:100%;width:360px;margin:0 auto}body .grid{grid-template-columns:1fr}body .brand{font-size:1rem}body nav a{padding:6px 9px}main.wrap{padding-top:18px}body .card{padding:18px}body .row{flex-wrap:wrap}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@import './learning.css';
+@import './responsive.css';
+
+:root {
+  color-scheme: dark;
+  --veil:rgb(6 20 29 / 78%);
+  --bg:#182f3c;
+  --paper:#263f4e;
+  --raised:#304b5c;
+  --line:#415c6b;
+  --edge:#7896a6;
+  --deep:#102734;
+  --ink:#edf6fa;
+  --muted:#b6cfd9;
+  --green:#83d34b;
+  --green-shadow:#528d2c;
+  --on-green:#203b18;
+  --blue:#2856a6;
+  --sky:#62c9ff;
+  --purple:#7451a6;
+  --orange:#a64f36;
+  --turquoise:#45c9bc;
+  --yellow:#ffd45c;
+  --coral:#ff958a;
+  --gold:#f29c35;
+  --lilac:#cfbaff;
+  --ice:#edf6fa;
+  --mint:#73ebcb;
+  --sand:#ffdda8;
+  --practice:#246748;
+  --exam:#245996;
+  --review:#984330;
+  --library:#694799;
+  --progress:#146765;
+  --selected:#174e70;
+  --positive:#1b513e;
+  --negative:#61363e;
+  --radius:1.12rem;
+  --gap:1.1rem;
+  --font:"Nunito","Trebuchet MS","Segoe UI",system-ui,sans-serif;
+  --display:"Nunito","Century Gothic",ui-rounded,"Trebuchet MS",system-ui,sans-serif;
+}
+:root:not(.dark) {
+  --bg:#215672;
+  --paper:#255b79;
+  --raised:#295e7b;
+  --deep:#133951;
+  --line:#537f9a;
+  --edge:#9abfd3;
+  --muted:#d1eaf4;
+  --sky:#99e0ff;
+  --lilac:#ecdeff;
+  --mint:#8dffdc;
+  --coral:#ffc5ac;
+  --green:#9fe660;
+}
+* {box-sizing:border-box}
+body {margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 var(--font);overflow-wrap:anywhere}
+.wrap {width:min(1180px,92%);margin:auto}
+header {background:var(--paper);border-bottom:2px solid var(--line)}
+header .wrap {min-height:5.25rem;gap:1rem}
+main.wrap {padding:1.85rem 0 3rem;min-height:78vh;outline:none}
+footer {padding:1.5rem 0;border-top:2px solid var(--line);font-size:1rem;color:var(--muted)}
+a {color:var(--sky);text-decoration:none}
+h1,h2,h3 {font-family:var(--display);font-weight:800;line-height:1.25;margin:0 0 .85rem;letter-spacing:-.035em}
+h1 {font-size:clamp(2rem,3vw,2.25rem)}
+h2 {margin-top:1.85rem;font-size:clamp(1.55rem,2vw,1.75rem)}
+h3 {font-size:1.375rem}
+p {margin:.5rem 0 1.15rem}
+small,.meta {font-size:1rem;color:var(--muted)}
+svg {width:1.5rem;height:1.5rem;flex:none;vertical-align:middle}
+h1 svg {height:1em;width:1em;margin-right:.65rem;color:var(--accent,var(--sky));vertical-align:-.12em}
+:focus-visible,.option:has(input:focus-visible) {outline:3px solid var(--yellow);outline-offset:4px}
+.skip:not(:focus) {position:absolute;left:-9999px}
+[hidden] {display:none!important}
+::selection {background:var(--yellow);color:var(--deep)}

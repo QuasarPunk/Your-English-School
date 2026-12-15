@@ -1,10 +1,14 @@
 # Your English School
 
-**Learn. Practice. Improve.** · MVP 0.1.0 by QuasarPunk
+**Learn. Practice. Improve.** · v0.1.1 — Colorful Learning Experience by QuasarPunk
 
 A free, static study space for independent learners. Choose topics, skills, register, grammar, format and approximate CEFR levels. Work through one question at a time, simulate a timed exam, or revisit frequent mistakes.
 
 ![Your English School home screen in Edge](assets/images/dashboard.png)
+
+[Practice](assets/images/practice-mode.png) · [Timed exam](assets/images/exam-mode.png) · [Grammar library](assets/images/grammar-library.png)
+
+New profiles start in Dark. Daylight retains the stored Light preference for compatibility. Both themes use solid blue surfaces and local SVG illustrations. Typography uses Nunito when available locally, with Century Gothic, Trebuchet MS and system fallbacks. No external font requests.
 
 ## Run locally
 
@@ -20,6 +24,7 @@ No installation, build or runtime dependencies. The UI uses HTML, CSS, native Ja
     node --test
 
 For optional browser checks, run `python tests/browser.py` with Python Playwright and Microsoft Edge available.
+Run `python tests/visual.py` for surface, text contrast, reflow and keyboard checks. Add `--capture` to refresh the four screenshots using isolated browser data.
 
 ## Study
 

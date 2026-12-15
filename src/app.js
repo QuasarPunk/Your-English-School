@@ -1,3 +1,4 @@
+import {confirmAction} from './components/confirm.js'
 import {load} from './core/contentLoader.js'
 import {restore,persist} from './core/storage.js'
 import {defaults} from './config/settings.js'
@@ -40,21 +41,24 @@ function boot(data){
     const dark=state.prefs.theme==='Dark'
     document.documentElement.classList.toggle('dark',dark)
     theme.innerHTML=icon(dark?'sun':'moon')
+    theme.title=dark?'Switch to day theme':'Switch to dark theme'
+    theme.setAttribute('aria-label',theme.title)
   }
   theme.onclick=()=>{
     state.prefs.theme=state.prefs.theme==='Dark'?'Light':'Dark'
     applyTheme();save()
     if(route()[0]==='settings') render()
   }
-  function start(ids,mode,minutes=0){
+  async function start(ids,mode,minutes=0){
     ids??=sample(filter(data.questions,{level:[state.prefs.level]}),10)
     if(!ids.length) return
-    if(state.active&&!confirm('Discard your unfinished session and start a new one?')) return
+    if(state.active&&!await confirmAction('Discard your unfinished session and start a new one?','Start new session')) return
     state.active=create(ids,data.byId,mode,minutes)
     save()
     navigate('session')
   }
   function end(){
+    document.querySelector('dialog[open]')?.close('cancel')
     const s=finish(state,data.byId)
     if(!s) return
     save()
@@ -70,6 +74,7 @@ function boot(data){
   }
   function render(){
     const [page,arg]=route()
+    root.dataset.page=page
     const {prefs,active}=state
     applyTheme()
     nav.innerHTML=Object.entries(routes).map(([key,label])=>

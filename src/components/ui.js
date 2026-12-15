@@ -27,5 +27,5 @@ const paths = {
 export const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${paths[name]}"/></svg>`
 export const select = (key, values, chosen) => `<select name="${key}">${values.map(v=>`<option ${v==chosen?'selected':''}>${esc(v)}</option>`).join('')}</select>`
 export const link = (route, label, style='') => `<a class="btn ${style}" href="#${route}">${label}</a>`
-export const bar = (n, label='Accuracy') => `<progress aria-label="${esc(label)}" max="100" value="${n}"></progress>`
+export const bar = (n, label='session.accuracy') => `<progress data-aria-label="${esc(label)}" max="100" value="${n}"></progress>`
 export const time = ms => [Math.floor(ms/60000), Math.floor(ms/1000)%60].map(n=>String(n).padStart(2,'0')).join(':')

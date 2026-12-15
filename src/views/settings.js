@@ -1,28 +1,32 @@
 import {confirmAction} from '../components/confirm.js'
 import {select} from '../components/ui.js'
+import {msg,bind} from '../components/messages.js'
+import {t} from '../services/i18n.js'
 import {counts,defaults} from '../config/settings.js'
 import {encode,decode} from '../core/storage.js'
 
 export function settings(root,state,data,commit){
   const p=state.prefs
-  root.innerHTML=`<div class="study"><h1>Settings</h1>
-  <form class="card"><h3>Study preferences</h3>
-  <label>Explanations <select name="lang"><option value="en">English</option><option value="es" ${p.lang==='es'?'selected':''}>Español</option></select></label>
-  <label>Theme <select name="theme"><option value="Dark">Dark</option><option value="Light" ${p.theme==='Light'?'selected':''}>Daylight</option></select></label>
-  <label>Default level ${select('level',data.taxonomy.level,p.level)}</label>
-  <label>Questions ${select('count',counts,p.count)}</label>
-  <button class="primary">Save preferences</button></form>
-  <section class="card"><h3>Local data</h3>
-  <p>History, drafts and preferences stay in this browser. Export a backup before clearing site data or switching devices.</p>
-  <button id="export">Export JSON</button>
-  <label>Import a backup<input type="file" accept=".json,application/json"></label>
-  <button id="reset">Delete progress</button></section><output role="status"></output></div>`
-  const report=msg=>root.querySelector('output').textContent=msg
+  const options=(key,values)=>`<select name="${key}">${values.map(v=>
+    `<option value="${v}" data-msg="settings.${v}" ${p[key]===v?'selected':''}></option>`).join('')}</select>`
+  root.innerHTML=`<div class="study"><h1>${msg('nav.settings')}</h1>
+  <form class="card"><h3>${msg('settings.preferences')}</h3>
+  <label>${msg('settings.explain')} ${options('lang',['auto','en','es'])}</label>
+  <label>${msg('settings.theme')} ${options('theme',['Dark','Light'])}</label>
+  <label>${msg('settings.level')} ${select('level',data.taxonomy.level,p.level)}</label>
+  <label>${msg('config.questions')} ${select('count',counts,p.count)}</label>
+  <button class="primary">${msg('settings.save')}</button></form>
+  <section class="card"><h3>${msg('settings.data')}</h3>
+  <p>${msg('settings.info')}</p>
+  <button id="export">${msg('settings.export')}</button>
+  <label class="btn settings-file">${msg('settings.import')}<input type="file" accept=".json,application/json"></label>
+  <button id="reset">${msg('settings.reset')}</button></section><output role="status"></output></div>`
+  const report=key=>bind(root.querySelector('output'),key)
   root.querySelector('form').onsubmit=e=>{
     e.preventDefault()
-    const prefs=Object.fromEntries(new FormData(e.target))
+    const prefs={...p,...Object.fromEntries(new FormData(e.target))}
     prefs.count=Number(prefs.count)
-    if(commit({...state,prefs})) report('Preferences saved.')
+    if(commit({...state,prefs})) report('settings.saved')
   }
   root.querySelector('#export').onclick=()=>{
     const a=document.createElement('a')
@@ -36,11 +40,11 @@ export function settings(root,state,data,commit){
     if(!file) return
     try{
       const next=decode(await file.text(),data)
-      if(await confirmAction('Replace all current progress and preferences with this backup?','Restore backup')&&commit(next)) report('Backup restored.')
-    }catch{report('Invalid or incompatible backup. Nothing was imported.')}
+      if(await confirmAction(t('settings.replace'),t('settings.restore'))&&commit(next)) report('settings.restored')
+    }catch{report('settings.invalid')}
     e.target.value=''
   }
   root.querySelector('#reset').onclick=async ()=>{
-    if(await confirmAction('Permanently delete history, written work and the unfinished session?','Delete progress')&&commit({...defaults(),prefs:p})) report('Progress deleted.')
+    if(await confirmAction(t('settings.delete'),t('settings.reset'))&&commit({...defaults(),prefs:p})) report('settings.deleted')
   }
 }

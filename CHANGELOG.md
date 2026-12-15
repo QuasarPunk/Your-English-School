@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 — Bilingual Learning Experience
+
+- Added instant ES / EN switching across all views, localized taxonomy labels, directions, feedback, settings, confirmations, dates and statistics.
+- Added independent explanation language preferences, automatic browser detection and compatibility with existing saved sessions.
+- Preserved English assessment content and live form nodes during switches, including timed exams, writing drafts and filters.
+- Added locale validation, browser regression tests and paired bilingual screenshots.
+
 ## 0.1.1 — Colorful Learning Experience
 
 - Made dark petroleum blue the default and mapped existing Light preferences to a solid Daylight palette.

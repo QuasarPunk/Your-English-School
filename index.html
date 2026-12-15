@@ -3,12 +3,21 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your English School</title>
 <link rel="stylesheet" href="./assets/css/base.css">
+<link rel="stylesheet" href="./assets/css/language.css">
 <link rel="icon" href="./assets/icons/book.svg">
 <script type="module" src="./src/app.js"></script>
 </head><body>
-<a class="skip" href="#content">Skip to content</a>
-<header><div class="wrap row"><a class="brand" href="#home"><img src="./assets/icons/book.svg" alt="">Your English School</a><nav aria-label="Main"></nav><button id="theme" aria-label="Switch theme"></button></div></header>
+<a class="skip" href="#content" data-msg="shell.skip"></a>
+<header>
+  <div class="wrap row">
+    <div class="mast">
+      <a class="brand" href="#home" lang="en"><img src="./assets/icons/book.svg" alt="">Your English School</a>
+      <div class="tools"><div class="language"></div><button id="theme"></button></div>
+    </div>
+    <nav data-aria-label="shell.main"></nav>
+  </div>
+</header>
 <div id="notice" role="alert"></div>
-<main class="wrap" id="content" tabindex="-1">Loading lessons…</main>
-<footer class="wrap row"><span>Learn. Practice. Improve.</span><span>Created by QuasarPunk</span></footer>
+<main class="wrap" id="content" tabindex="-1"><span data-msg="shell.loading"></span></main>
+<footer class="wrap row"><span data-msg="shell.tagline"></span><span data-msg="shell.credit"></span></footer>
 </body></html>

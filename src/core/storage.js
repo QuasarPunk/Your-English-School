@@ -1,3 +1,4 @@
+import {languages,detect} from '../services/i18n.js'
 import {counts,defaults,key} from '../config/settings.js'
 import {evaluate} from '../exercises/registry.js'
 
@@ -16,7 +17,10 @@ export function decode(raw,data){
   }
   const p=state.prefs
   check(state.version===1&&Array.isArray(state.history)&&p&&counts.includes(p.count))
-  check(['en','es'].includes(p.lang)&&['Light','Dark'].includes(p.theme)&&data.taxonomy.level.includes(p.level))
+  // v1 backups used lang exclusively for explanations. Keep that choice.
+  if(!Object.hasOwn(p,'ui')) p.ui=detect()
+  check(languages.includes(p.ui))
+  check(['auto','en','es'].includes(p.lang)&&['Light','Dark'].includes(p.theme)&&data.taxonomy.level.includes(p.level))
   const sessions=state.active===null?state.history:[state.active,...state.history]
   check(unique(sessions.map(s=>s.id)))
   for(const s of sessions){

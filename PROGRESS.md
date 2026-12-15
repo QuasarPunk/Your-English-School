@@ -1,4 +1,4 @@
-# Your English School · v0.1.1 recovery log
+# Your English School · v0.1.2 recovery log
 
 Read the latest entry first. Work locally in this checkout. No remote publishing or push.
 
@@ -60,3 +60,15 @@ Read the latest entry first. Work locally in this checkout. No remote publishing
 ## v0.1.1 — Final verification
 - Content validation passed for 180 questions, 12 readings and 25 lessons. All 13 Node tests passed. Edge browser.py and visual.py passed, including confirmation cancellation, backup round trip, timer expiry, keyboard and layout checks. No observed console errors.
 - No outstanding implementation blocker. No commit or deployment. Next suggested check: manual accessibility testing on other browser engines and real mobile devices.
+
+## v0.1.2 — Bilingual Learning Experience · Integration
+- Added data/locales/{es,en}.json, services/i18n.js, components/{languageSwitch,messages}.js, exercises/instructions.js and language.css. Converted the shell, all views, renderers, confirmations and preferences to live text bindings. No question bank or scoring changes.
+- Saved ui is independent of lang. Existing v1 snapshots gain detected ui while retaining explicit explanations. New profiles default to auto. Form nodes stay mounted.
+- Added scripts/validate-locales.mjs and tests/i18n.test.js. Validated 324 string keys per language. Node 17/17 passed. Existing browser test now specifies English. Visual test checks the moving indicator background. Both passed separately.
+- Next: repeated bilingual exam switches, session identity, backup compatibility, responsive captures and documentation.
+
+## v0.1.2 — Bilingual Learning Experience · Final verification
+- Updated README, AGENTS, CHANGELOG, docs/ARCHITECTURE and docs/CONTENT_GUIDE. Added tests/bilingual.py and paired home, exam and library screenshots in assets/images. Sticky header keeps the language switch accessible on mobile.
+- Fixed a previous fade continuing when reduced motion was enabled. Explicit English locale in the original browser suite and indicator-aware contrast measurement keep existing checks meaningful.
+- Both validators passed (180 activities, 12 readings, 25 lessons and 324 keys per locale). Node passed 17/17. Edge browser.py, visual.py and bilingual.py passed. Verified Spanish fallback, saved preference reload, mobile reflow, keyboard focus, six switches in a timed exam, unchanged answers and question order, typed exam input, drafts, history and independent explanations. No observed console errors.
+- No changes to question banks, assessment keys or CEFR. No commit, push or deployment. Requires modern JSON import attributes. Next recommended QA: cross-engine and screen-reader checks. No known local blocker.

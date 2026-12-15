@@ -143,7 +143,7 @@ if __name__ == "__main__":
         try:
             with sync_playwright() as p:
                 browser = p.chromium.launch(channel="msedge", headless=True)
-                exercise(browser.new_page(), "http://127.0.0.1:%s/" % server.server_port)
+                exercise(browser.new_page(locale="en-US"), "http://127.0.0.1:%s/" % server.server_port)
                 browser.close()
         finally:
             server.shutdown()

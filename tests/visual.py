@@ -36,7 +36,9 @@ def inspect(page, base):
                     layer=layer.parentElement
                 if(!layer) continue
                 const style=getComputedStyle(el), size=parseFloat(style.fontSize)
-                const fg=lum(style.color), bg=lum(getComputedStyle(layer).backgroundColor)
+                const surface=el.matches('.language [aria-pressed=true]') ?
+                    getComputedStyle(el.parentElement,'::before') : getComputedStyle(layer)
+                const fg=lum(style.color), bg=lum(surface.backgroundColor)
                 const ratio=(Math.max(fg,bg)+.05)/(Math.min(fg,bg)+.05)
                 if(ratio<((size>=24 || (size>=18.67 && +style.fontWeight>=700)) ? 3 : 4.5))
                     throw Error('Text contrast '+ratio+' '+el.outerHTML.slice(0,100))

@@ -1,10 +1,10 @@
 {
   "name": "your-english-school",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "validate": "node scripts/validate-content.mjs"
+    "validate": "node scripts/validate-content.mjs && node scripts/validate-locales.mjs"
   }
 }

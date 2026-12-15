@@ -1,0 +1,71 @@
+{
+  "level": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "topics": [
+    "Everyday Life",
+    "Technology",
+    "Robotics and Computing",
+    "Nature and Environment",
+    "Science",
+    "Geography",
+    "History",
+    "Society and Culture",
+    "Business and Careers",
+    "Education",
+    "Travel",
+    "Literature and Philosophy"
+  ],
+  "skills": [
+    "Grammar",
+    "Vocabulary",
+    "Reading Comprehension",
+    "Writing",
+    "Written Phonetics Theory"
+  ],
+  "register": [
+    "Formal",
+    "Informal",
+    "Neutral"
+  ],
+  "grammarFocus": [
+    "Simple Present",
+    "Simple Past",
+    "Simple Future",
+    "Present Progressive",
+    "Past Progressive",
+    "Present Perfect",
+    "Present Perfect Progressive",
+    "Past Perfect",
+    "Future Forms",
+    "Comparatives and Superlatives",
+    "Conditionals",
+    "Modal Verbs",
+    "Passive Voice",
+    "Reported Speech",
+    "Relative Clauses",
+    "Prepositions",
+    "Articles and Determiners",
+    "Quantifiers",
+    "Phrasal Verbs",
+    "Connectors",
+    "Word Formation",
+    "Advanced Sentence Structures",
+    "Irregular Past Participles",
+    "Auxiliary Verbs",
+    "Phonetics Theory"
+  ],
+  "type": [
+    "Multiple Choice",
+    "Fill in the Blank",
+    "True or False",
+    "Error Correction",
+    "Sentence Ordering",
+    "Guided Writing"
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "a1-market-day",
+    "title": "Market day",
+    "text": "I am Luz. On Saturdays I walk to the market with Dad. He buys bread. I buy red apples for Mum.",
+    "level": "A1",
+    "topics": [
+      "Everyday Life"
+    ]
+  },
+  {
+    "id": "a1-our-class",
+    "title": "Our class",
+    "text": "Our English class starts at ten. We read a story and draw a picture. Our teacher puts the pictures on the wall.",
+    "level": "A1",
+    "topics": [
+      "Education"
+    ]
+  },
+  {
+    "id": "a2-a-different-route",
+    "title": "A different route",
+    "text": "The bridge was closed on Sunday, so Ben took the ferry. The trip was longer than usual, but he loved the view of the hills.",
+    "level": "A2",
+    "topics": [
+      "Travel"
+    ]
+  },
+  {
+    "id": "a2-garden-club",
+    "title": "Garden club",
+    "text": "We need help in our school garden this Friday. Come after lunch and bring gloves. We have enough tools for everyone. New members are welcome!",
+    "level": "A2",
+    "topics": [
+      "Nature and Environment"
+    ]
+  },
+  {
+    "id": "b1-a-careful-machine",
+    "title": "A careful machine",
+    "text": "At first, our classroom robot dropped every paper cup it picked up. We reduced the pressure of its grip. Now the cups stay intact, although the robot still struggles with wet surfaces.",
+    "level": "B1",
+    "topics": [
+      "Robotics and Computing"
+    ]
+  },
+  {
+    "id": "b1-local-memories",
+    "title": "Local memories",
+    "text": "A town museum asked residents for old photos. Many arrived without dates. Instead of guessing, the staff invited neighbours to identify shops in the pictures and checked when those businesses opened.",
+    "level": "B1",
+    "topics": [
+      "History"
+    ]
+  },
+  {
+    "id": "b2-a-second-interview",
+    "title": "A second interview",
+    "text": "For years our panel asked applicants to describe a successful lesson. Fluent storytellers often stood out, yet we learnt little about how they responded to confusion. This year we gave each candidate an anonymous sample of student work and ten minutes to plan feedback. We still ask about past experience, but it no longer carries most of the weight.",
+    "level": "B2",
+    "topics": [
+      "Business and Careers"
+    ]
+  },
+  {
+    "id": "b2-a-cooler-street",
+    "title": "A cooler street",
+    "text": "On one side of Bell Street, volunteers planted trees. Across the road, the pavement remained bare. Three summers later, shaded benches were noticeably cooler at noon. A local headline called the project a cure for urban heat. The volunteers were more cautious. Their thermometers had measured surfaces on a single street, never air temperatures across the district.",
+    "level": "B2",
+    "topics": [
+      "Nature and Environment"
+    ]
+  },
+  {
+    "id": "c1-the-quiet-override",
+    "title": "The quiet override",
+    "text": "When a warehouse introduced automated sorting, managers expected manual overrides to dwindle. Instead, they rose. A closer inspection revealed that operators were setting aside parcels whose labels were legible to the scanner but whose packaging suggested damage. The efficiency dashboard treated each intervention as a delay. Only after returns were matched to individual shifts did the apparent underperformance acquire a rather different complexion. Shifts with more interventions had fewer complaints about broken goods.",
+    "level": "C1",
+    "topics": [
+      "Robotics and Computing"
+    ]
+  },
+  {
+    "id": "c1-the-polished-portfolio",
+    "title": "The polished portfolio",
+    "text": "Applicants for a teaching fellowship submit a portfolio of exemplary lessons. Impressive as these collections are, they seldom reveal how a teacher recovers when an activity falls flat. I would reserve a page for an abandoned plan, annotated with the first signs of trouble and the adjustments that followed. Such a page might prove awkward to score. That inconvenience strikes me as a modest price for a glimpse of professional judgement in motion.",
+    "level": "C1",
+    "topics": [
+      "Education"
+    ]
+  },
+  {
+    "id": "c2-footnotes-to-silence",
+    "title": "Footnotes to silence",
+    "text": "The editor congratulates herself on having restored the novelist’s voice by excising the marginalia accumulated over a century of classroom use. One hesitates to begrudge the reader a clean page. Yet the pencilled objections, impatient question marks and occasional recipes had made visible a fact the immaculate edition contrives to obscure. A novel survives in part by being put to uses its author could scarcely have sanctioned. A facsimile of even one such page might have complicated the editor’s triumph rather profitably.",
+    "level": "C2",
+    "topics": [
+      "Literature and Philosophy"
+    ]
+  },
+  {
+    "id": "c2-the-baseline",
+    "title": "The baseline",
+    "text": "A restoration scheme promises to return the estuary to its natural state, dated with curious precision to the first comprehensive survey. That document, compiled to facilitate dredging, records navigable channels with exemplary care and salt marshes almost in passing. To adopt its silences as evidence of absence would be to let the priorities of a shipping office dictate the limits of ecological ambition. The survey deserves consultation, certainly, though perhaps in the company of less official witnesses, such as the sediment itself.",
+    "level": "C2",
+    "topics": [
+      "Nature and Environment"
+    ]
+  }
+]

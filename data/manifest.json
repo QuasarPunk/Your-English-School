@@ -1,0 +1,13 @@
+{
+  "banks": [
+    "exercises/a1.json",
+    "exercises/a2.json",
+    "exercises/b1.json",
+    "exercises/b2.json",
+    "exercises/c1.json",
+    "exercises/c2.json"
+  ],
+  "readings": "readings/texts.json",
+  "lessons": "lessons/library.json",
+  "taxonomy": "taxonomy.json"
+}

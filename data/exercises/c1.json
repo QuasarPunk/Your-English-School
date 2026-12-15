@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "c1-001",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Never before ___ I faced such a demanding panel. (present perfect)",
+    "answers": [
+      "have"
+    ],
+    "explanation": {
+      "en": "A negative or restrictive phrase placed first for emphasis often triggers auxiliary–subject inversion in the main clause.",
+      "es": "Una expresión negativa o restrictiva al inicio suele exigir inversión de auxiliar y sujeto en la principal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-002",
+    "level": "C1",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Science"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Build a sentence starting with “Only after replication”.",
+    "parts": [
+      "Only after replication",
+      "did the team",
+      "publish",
+      "its findings."
+    ],
+    "answers": [
+      "Only after replication did the team publish its findings."
+    ],
+    "explanation": {
+      "en": "A negative or restrictive phrase placed first for emphasis often triggers auxiliary–subject inversion in the main clause.",
+      "es": "Una expresión negativa o restrictiva al inicio suele exigir inversión de auxiliar y sujeto en la principal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-003",
+    "level": "C1",
+    "type": "Error Correction",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: Rarely we have encountered such enthusiasm.",
+    "answers": [
+      "Rarely have we encountered such enthusiasm."
+    ],
+    "explanation": {
+      "en": "A negative or restrictive phrase placed first for emphasis often triggers auxiliary–subject inversion in the main clause.",
+      "es": "Una expresión negativa o restrictiva al inicio suele exigir inversión de auxiliar y sujeto en la principal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-004",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Under no circumstances ___ operators bypass this step. (choose the modal giving advice)",
+    "options": [
+      {
+        "id": "a",
+        "text": "should"
+      },
+      {
+        "id": "b",
+        "text": "might have"
+      },
+      {
+        "id": "c",
+        "text": "did"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "A negative or restrictive phrase placed first for emphasis often triggers auxiliary–subject inversion in the main clause.",
+      "es": "Una expresión negativa o restrictiva al inicio suele exigir inversión de auxiliar y sujeto en la principal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-005",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "History"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Not until the archive opened ___ historians discover the letters. (simple past)",
+    "answers": [
+      "did"
+    ],
+    "explanation": {
+      "en": "A negative or restrictive phrase placed first for emphasis often triggers auxiliary–subject inversion in the main clause.",
+      "es": "Una expresión negativa o restrictiva al inicio suele exigir inversión de auxiliar y sujeto en la principal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-006",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "No sooner had I sat down ___ the interview began.",
+    "options": [
+      {
+        "id": "a",
+        "text": "than"
+      },
+      {
+        "id": "b",
+        "text": "when"
+      },
+      {
+        "id": "c",
+        "text": "that"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "No sooner pairs with than to mark immediate succession.",
+      "es": "No sooner se combina con than para indicar sucesión inmediata."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-007",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Technology"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Hardly had the server restarted ___ the queue filled again.",
+    "options": [
+      {
+        "id": "a",
+        "text": "when"
+      },
+      {
+        "id": "b",
+        "text": "than"
+      },
+      {
+        "id": "c",
+        "text": "that"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Hardly ... when links events in rapid succession.",
+      "es": "Hardly ... when vincula hechos casi simultáneos."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-008",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "Had the wetland been drained, the birds ___ their habitat. (lose, would, unreal past)",
+    "answers": [
+      "would have lost"
+    ],
+    "explanation": {
+      "en": "For an unlikely present or future situation, use if plus past form and would plus base verb. For an unreal past, use had plus participle and would have plus participle.",
+      "es": "Para hipótesis presentes usa if más pasado y would más verbo base. Para un pasado irreal usa had más participio y would have más participio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-009",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "If I had accepted that offer, I ___ abroad now. (live, would, progressive)",
+    "answers": [
+      "would be living",
+      "'d be living"
+    ],
+    "explanation": {
+      "en": "A past decision has an imagined ongoing result now.",
+      "es": "Una decisión pasada tiene una consecuencia hipotética en curso ahora."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-010",
+    "level": "C1",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "Build a sentence starting with “Were I in your position,”.",
+    "parts": [
+      "Were I in your position,",
+      "I would",
+      "invite",
+      "anonymous feedback."
+    ],
+    "answers": [
+      "Were I in your position, I would invite anonymous feedback."
+    ],
+    "explanation": {
+      "en": "Were I is a formal alternative to if I were in a hypothetical condition.",
+      "es": "Were I equivale a if I were en una condición hipotética formal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-011",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "Which is equivalent to “If the sensor were to fail”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Were the sensor to fail"
+      },
+      {
+        "id": "b",
+        "text": "Had the sensor failed"
+      },
+      {
+        "id": "c",
+        "text": "Did the sensor fail"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Were can replace if plus subject plus were by inversion.",
+      "es": "Were antepuesto sustituye a if con sujeto y were mediante inversión."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-012",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Modal Verbs"
+    ],
+    "prompt": "The figures were public, so you needn't ___ for access. (pay, completed action)",
+    "answers": [
+      "have paid"
+    ],
+    "explanation": {
+      "en": "Needn't have paid implies that payment was made unnecessarily.",
+      "es": "Needn't have paid implica que se pagó sin necesidad."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-013",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Science"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Modal Verbs"
+    ],
+    "prompt": "Which expresses a strong positive deduction about the past?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The sample must have leaked"
+      },
+      {
+        "id": "b",
+        "text": "The sample might leak"
+      },
+      {
+        "id": "c",
+        "text": "The sample should be sealed"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Must have plus participle marks a confident inference.",
+      "es": "Must have más participio indica una deducción firme."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-014",
+    "level": "C1",
+    "type": "Error Correction",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Modal Verbs"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: She might has misunderstood the rubric.",
+    "answers": [
+      "She might have misunderstood the rubric."
+    ],
+    "explanation": {
+      "en": "A core modal takes a base verb. Must expresses obligation, might possibility and should advice. Modal plus have and participle looks back.",
+      "es": "Los modales llevan verbo base. Must indica obligación, might posibilidad y should consejo. Con have y participio se refieren al pasado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-015",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Science"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Passive Voice"
+    ],
+    "prompt": "The samples are believed ___ contaminated before arrival. (be, perfect infinitive)",
+    "answers": [
+      "to have been"
+    ],
+    "explanation": {
+      "en": "The perfect infinitive places the condition before the current belief.",
+      "es": "El infinitivo perfecto sitúa la condición antes de la creencia actual."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-016",
+    "level": "C1",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Passive Voice"
+    ],
+    "prompt": "Build a sentence starting with “The firmware”.",
+    "parts": [
+      "The firmware",
+      "should have been",
+      "updated",
+      "before deployment."
+    ],
+    "answers": [
+      "The firmware should have been updated before deployment."
+    ],
+    "explanation": {
+      "en": "Use a form of be plus the past participle to focus on what receives the action. Mark tense on be.",
+      "es": "Usa be conjugado más participio para destacar lo que recibe la acción. El tiempo se marca en be."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-017",
+    "level": "C1",
+    "type": "Error Correction",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Passive Voice"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: Confidential files must be keep secure.",
+    "answers": [
+      "Confidential files must be kept secure."
+    ],
+    "explanation": {
+      "en": "Use a form of be plus the past participle to focus on what receives the action. Mark tense on be.",
+      "es": "Usa be conjugado más participio para destacar lo que recibe la acción. El tiempo se marca en be."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-018",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Reported Speech"
+    ],
+    "prompt": "Report with full backshift: “I have resigned.” She said she ___ . (resign)",
+    "answers": [
+      "had resigned",
+      "'d resigned"
+    ],
+    "explanation": {
+      "en": "With full backshift, present perfect becomes past perfect.",
+      "es": "Con desplazamiento completo, el presente perfecto pasa a pasado perfecto."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-019",
+    "level": "C1",
+    "type": "Error Correction",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Reported Speech"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: Could you clarify why were the grades revised?",
+    "answers": [
+      "Could you clarify why the grades were revised?"
+    ],
+    "explanation": {
+      "en": "Report speech from a new viewpoint. After a past reporting verb, a present often shifts to past. Use statement order in indirect questions.",
+      "es": "Al informar desde otra perspectiva, el presente suele pasar al pasado. Las preguntas indirectas conservan el orden declarativo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-020",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Relative Clauses"
+    ],
+    "prompt": "The colleague to ___ I addressed the query has retired.",
+    "options": [
+      {
+        "id": "a",
+        "text": "whom"
+      },
+      {
+        "id": "b",
+        "text": "who"
+      },
+      {
+        "id": "c",
+        "text": "whose"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use who for people, which for things and whose for possession. After a fronted preposition use whom for people. Extra information takes commas.",
+      "es": "Usa who para personas, which para cosas y whose para posesión. Tras preposición antepuesta usa whom para personas. La información adicional va entre comas."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-021",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Relative Clauses"
+    ],
+    "prompt": "Emissions fell sharply, ___ surprised even the auditors.",
+    "options": [
+      {
+        "id": "a",
+        "text": "which"
+      },
+      {
+        "id": "b",
+        "text": "that"
+      },
+      {
+        "id": "c",
+        "text": "what"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Which can refer to the entire preceding clause.",
+      "es": "Which puede referirse a toda la oración anterior."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-022",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Relative Clauses"
+    ],
+    "prompt": "The poet, ___ early work was lost, kept meticulous diaries.",
+    "options": [
+      {
+        "id": "a",
+        "text": "whose"
+      },
+      {
+        "id": "b",
+        "text": "whom"
+      },
+      {
+        "id": "c",
+        "text": "which"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use who for people, which for things and whose for possession. After a fronted preposition use whom for people. Extra information takes commas.",
+      "es": "Usa who para personas, which para cosas y whose para posesión. Tras preposición antepuesta usa whom para personas. La información adicional va entre comas."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-023",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Prepositions"
+    ],
+    "prompt": "We object to ___ excluded from negotiations. (be)",
+    "answers": [
+      "being"
+    ],
+    "explanation": {
+      "en": "A preposition relates words. Use at for clock times, on for days and in for months. Learn verb combinations together. Follow prepositions with nouns or -ing forms.",
+      "es": "Las preposiciones relacionan palabras. Usa at con horas, on con días e in con meses. Tras preposición usa sustantivo o forma en -ing."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-024",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Science"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Prepositions"
+    ],
+    "prompt": "The team succeeded ___ isolating the compound. (in, on or at)",
+    "answers": [
+      "in"
+    ],
+    "explanation": {
+      "en": "Succeed in doing something describes achieving a goal.",
+      "es": "Succeed in más verbo en -ing expresa el logro de un objetivo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-025",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Connectors"
+    ],
+    "prompt": "___ having secured funding, the team postponed fieldwork.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Despite"
+      },
+      {
+        "id": "b",
+        "text": "Although they"
+      },
+      {
+        "id": "c",
+        "text": "Because they"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Choose a connector for the logical link. Although introduces a contrasting clause. Despite takes a noun or -ing form.",
+      "es": "Elige según la relación lógica. Although introduce una oración de contraste. Despite lleva sustantivo o forma en -ing."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-026",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Connectors"
+    ],
+    "prompt": "The rubric was revised ___ students could assess their own work. (purpose)",
+    "options": [
+      {
+        "id": "a",
+        "text": "so that"
+      },
+      {
+        "id": "b",
+        "text": "despite"
+      },
+      {
+        "id": "c",
+        "text": "whereas"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "So that introduces an intended outcome.",
+      "es": "So that introduce una finalidad."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-027",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Connectors"
+    ],
+    "prompt": "The proposal is costly. ___, it remains our safest option.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nevertheless"
+      },
+      {
+        "id": "b",
+        "text": "Consequently"
+      },
+      {
+        "id": "c",
+        "text": "For instance"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Nevertheless signals a concession despite the cost.",
+      "es": "Nevertheless expresa concesión a pesar del costo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-028",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Technology"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Word Formation"
+    ],
+    "prompt": "The two platforms lack ___. (interoperable)",
+    "answers": [
+      "interoperability"
+    ],
+    "explanation": {
+      "en": "Choose the word class required by the sentence. A suffix can turn a verb into a noun or an adjective into an adverb.",
+      "es": "Elige la categoría que exige la oración. Un sufijo puede formar un sustantivo o un adverbio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-029",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Word Formation"
+    ],
+    "prompt": "The panel questioned the ___ of the estimate. (accurate)",
+    "answers": [
+      "accuracy"
+    ],
+    "explanation": {
+      "en": "Choose the word class required by the sentence. A suffix can turn a verb into a noun or an adjective into an adverb.",
+      "es": "Elige la categoría que exige la oración. Un sufijo puede formar un sustantivo o un adverbio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-030",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Word Formation"
+    ],
+    "prompt": "The damage was deemed ___. (reverse, adjective meaning impossible to undo)",
+    "answers": [
+      "irreversible"
+    ],
+    "explanation": {
+      "en": "Choose the word class required by the sentence. A suffix can turn a verb into a noun or an adjective into an adverb.",
+      "es": "Elige la categoría que exige la oración. Un sufijo puede formar un sustantivo o un adverbio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-031",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Word Formation"
+    ],
+    "prompt": "The evidence was ___ weak. (surprise, adverb)",
+    "answers": [
+      "surprisingly"
+    ],
+    "explanation": {
+      "en": "Choose the word class required by the sentence. A suffix can turn a verb into a noun or an adjective into an adverb.",
+      "es": "Elige la categoría que exige la oración. Un sufijo puede formar un sustantivo o un adverbio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-032",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Science"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Quantifiers"
+    ],
+    "prompt": "Very ___ evidence survived the audit. (little or few)",
+    "answers": [
+      "little"
+    ],
+    "explanation": {
+      "en": "Use many, few and fewer with plural count nouns. Use much, little and less with uncountable quantities.",
+      "es": "Many, few y fewer acompañan plurales contables. Much, little y less expresan cantidades incontables."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-033",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Quantifiers"
+    ],
+    "prompt": "There were ___ objections than anticipated. (formal count comparison: less or fewer)",
+    "answers": [
+      "fewer"
+    ],
+    "explanation": {
+      "en": "Use many, few and fewer with plural count nouns. Use much, little and less with uncountable quantities.",
+      "es": "Many, few y fewer acompañan plurales contables. Much, little y less expresan cantidades incontables."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-034",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Phrasal Verbs"
+    ],
+    "prompt": "We need to ___ the discrepancy before signing. (resolve)",
+    "options": [
+      {
+        "id": "a",
+        "text": "sort out"
+      },
+      {
+        "id": "b",
+        "text": "turn down"
+      },
+      {
+        "id": "c",
+        "text": "put off"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Sort out means resolve. Put off means postpone.",
+      "es": "Sort out significa resolver. Put off significa posponer."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-035",
+    "level": "C1",
+    "type": "Error Correction",
+    "topics": [
+      "Technology"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phrasal Verbs"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: The team ruled out it after testing.",
+    "answers": [
+      "The team ruled it out after testing."
+    ],
+    "explanation": {
+      "en": "Learn a verb and its particle as a unit. Put a pronoun between the parts of a separable phrasal verb.",
+      "es": "Aprende verbo y partícula juntos. En verbos separables el pronombre se coloca entre ambos."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-036",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Science"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Past Perfect"
+    ],
+    "prompt": "For months prior to publication, the researchers had been ___ the model. (refine)",
+    "answers": [
+      "refining"
+    ],
+    "explanation": {
+      "en": "The refining continued over a period before publication. Had been takes the -ing form, and refine drops its final e.",
+      "es": "El proceso se prolongó antes de la publicación. Tras had been se usa la forma en -ing y refine pierde la e final."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-037",
+    "level": "C1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Irregular Past Participles"
+    ],
+    "prompt": "The manuscript has been ___ from circulation. (withdraw)",
+    "answers": [
+      "withdrawn"
+    ],
+    "explanation": {
+      "en": "Learn irregular verb forms in sets. Use the participle after perfect have or passive be.",
+      "es": "Aprende series de formas irregulares. Usa el participio después de have perfecto o be pasivo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-038",
+    "level": "C1",
+    "type": "Error Correction",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Irregular Past Participles"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: The new director has undertook a review.",
+    "answers": [
+      "The new director has undertaken a review."
+    ],
+    "explanation": {
+      "en": "Learn irregular verb forms in sets. Use the participle after perfect have or passive be.",
+      "es": "Aprende series de formas irregulares. Usa el participio después de have perfecto o be pasivo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-039",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Written Phonetics Theory"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phonetics Theory"
+    ],
+    "prompt": "Why does “needed” have an extra syllable compared with “need”?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The stem ends in a d sound"
+      },
+      {
+        "id": "b",
+        "text": "The spelling has two vowels"
+      },
+      {
+        "id": "c",
+        "text": "Every regular past adds a syllable"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Need ends in d. Both t and d trigger a separate syllable in the regular past, so needed has two syllables.",
+      "es": "Need termina en d. Tanto t como d requieren una sílaba adicional en el pasado regular, por eso needed tiene dos sílabas."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-040",
+    "level": "C1",
+    "type": "True or False",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Written Phonetics Theory"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phonetics Theory"
+    ],
+    "prompt": "The ending in “laughed” is voiced because the spelling ends in the letter d.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "answers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "Laugh ends in the voiceless sound made by f, despite the spelling gh. Its past ending therefore sounds like t.",
+      "es": "Aunque se escribe gh, laugh termina en el sonido sordo de f. Por eso la terminación del pasado suena como t."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-041",
+    "level": "C1",
+    "type": "True or False",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Written Phonetics Theory"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phonetics Theory"
+    ],
+    "prompt": "The American R in “red” requires repeated tongue contact with the roof of the mouth.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "answers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "A trill needs repeated contact. The usual American R is an approximant, with a narrow space between the tongue and the roof of the mouth.",
+      "es": "Una vibrante múltiple requiere contacto repetido. La erre estadounidense habitual es aproximante, con un pequeño espacio entre la lengua y el paladar."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-042",
+    "level": "C1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Auxiliary Verbs"
+    ],
+    "prompt": "Which interview question uses the auxiliary correctly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Why did you choose that approach?"
+      },
+      {
+        "id": "b",
+        "text": "Why did you chose that approach?"
+      },
+      {
+        "id": "c",
+        "text": "Why you did choose that approach?"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use do, does or did to form simple questions and negatives with ordinary verbs. Move an existing auxiliary before the subject in direct questions.",
+      "es": "Usa do, does o did en preguntas y negaciones simples con verbos comunes. En preguntas directas antepón el auxiliar existente."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c1-043",
+    "level": "C1",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c1-the-quiet-override",
+    "prompt": "What assumption did the dashboard encode?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intervention counts as lost efficiency"
+      },
+      {
+        "id": "b",
+        "text": "All damaged goods are returned"
+      },
+      {
+        "id": "c",
+        "text": "Scanners cannot read labels"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The display registered delay without considering avoided damage.",
+      "es": "El indicador registraba demoras sin considerar daños evitados."
+    }
+  },
+  {
+    "id": "c1-044",
+    "level": "C1",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c1-the-quiet-override",
+    "prompt": "What does “complexion” refer to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "How performance was interpreted"
+      },
+      {
+        "id": "b",
+        "text": "The colour of packaging"
+      },
+      {
+        "id": "c",
+        "text": "The physical state of staff"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "New evidence changed the appearance of the problem.",
+      "es": "La nueva evidencia cambió la interpretación del problema."
+    }
+  },
+  {
+    "id": "c1-045",
+    "level": "C1",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c1-the-quiet-override",
+    "prompt": "Which inference is justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Some overrides may serve quality control"
+      },
+      {
+        "id": "b",
+        "text": "Every delay prevents damage"
+      },
+      {
+        "id": "c",
+        "text": "Automation caused all breakages"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The association supports a possibility without establishing universal causation.",
+      "es": "La asociación sugiere una posibilidad sin probar causalidad universal."
+    }
+  },
+  {
+    "id": "c1-046",
+    "level": "C1",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c1-the-polished-portfolio",
+    "prompt": "Why include an abandoned plan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To expose adaptive reasoning"
+      },
+      {
+        "id": "b",
+        "text": "To reduce paperwork"
+      },
+      {
+        "id": "c",
+        "text": "To standardise lesson length"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Annotations show how a teacher responds to difficulty.",
+      "es": "Las notas muestran cómo responde el docente ante dificultades."
+    }
+  },
+  {
+    "id": "c1-047",
+    "level": "C1",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c1-the-polished-portfolio",
+    "prompt": "What does “falls flat” mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fails to engage"
+      },
+      {
+        "id": "b",
+        "text": "Ends early"
+      },
+      {
+        "id": "c",
+        "text": "Becomes physically level"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The next sentence refers to signs of trouble.",
+      "es": "La oración siguiente alude a señales de problemas."
+    }
+  },
+  {
+    "id": "c1-048",
+    "level": "C1",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c1-the-polished-portfolio",
+    "prompt": "What is the writer’s stance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Persuasive with a concession"
+      },
+      {
+        "id": "b",
+        "text": "Indifferent and detached"
+      },
+      {
+        "id": "c",
+        "text": "Hostile to all portfolios"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The writer acknowledges scoring difficulty while defending the proposal.",
+      "es": "Reconoce la dificultad de puntuar mientras defiende la propuesta."
+    }
+  },
+  {
+    "id": "c1-049",
+    "level": "C1",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Writing"
+    ],
+    "type": "Guided Writing",
+    "register": "Formal",
+    "grammarFocus": [
+      "Present Perfect Progressive"
+    ],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "prompt": "In a teaching interview, contrast the two present perfect forms using a classroom example.",
+    "model": "I would put two sentences on the board. I have marked ten essays highlights the completed total. I have been marking essays focuses on the activity and its duration. I would then ask which sentence tells us how many.",
+    "length": "30–65 words",
+    "criteria": [
+      "Contrast result and activity.",
+      "Include a question that tests the distinction.",
+      "Check punctuation and spelling."
+    ],
+    "explanation": {
+      "en": "A quantity makes the result visible.",
+      "es": "Una cantidad hace visible el resultado."
+    }
+  },
+  {
+    "id": "c1-050",
+    "level": "C1",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Writing"
+    ],
+    "type": "Guided Writing",
+    "register": "Formal",
+    "grammarFocus": [
+      "Modal Verbs"
+    ],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "prompt": "Write a tactful message to a colleague about a missed deadline. Suggest a way to prevent a repeat.",
+    "model": "Hi Jo, I noticed the figures came in after the review closed. We may have underestimated the time needed for checks. Could we agree on an earlier internal deadline next month so we have room for revisions?",
+    "length": "30–65 words",
+    "criteria": [
+      "Describe the issue without assigning blame.",
+      "Use a modal for a polite request.",
+      "Check punctuation and spelling."
+    ],
+    "explanation": {
+      "en": "Could we invites collaboration.",
+      "es": "Could we invita a colaborar."
+    }
+  }
+]

@@ -1,0 +1,666 @@
+[
+  {
+    "id": "a2-001",
+    "level": "A2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Travel"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Simple Past"
+    ],
+    "prompt": "We ___ a train last night. (take)",
+    "answers": [
+      "took"
+    ],
+    "explanation": {
+      "en": "Use the past form for completed events at a finished time. After did, use the base form.",
+      "es": "Usa el pasado para hechos terminados. Después de did va la forma base."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-002",
+    "level": "A2",
+    "type": "Error Correction",
+    "topics": [
+      "Society and Culture"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Simple Past"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: Did they watched the film?",
+    "answers": [
+      "Did they watch the film?"
+    ],
+    "explanation": {
+      "en": "Use the past form for completed events at a finished time. After did, use the base form.",
+      "es": "Usa el pasado para hechos terminados. Después de did va la forma base."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-003",
+    "level": "A2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Past Progressive"
+    ],
+    "prompt": "At eight last night I ___ washing up. (be)",
+    "answers": [
+      "was"
+    ],
+    "explanation": {
+      "en": "Use was or were plus an -ing form for an activity in progress at a past moment.",
+      "es": "Was o were más -ing describe una acción en curso en un momento pasado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-004",
+    "level": "A2",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Past Progressive"
+    ],
+    "prompt": "Build a sentence starting with “They”.",
+    "parts": [
+      "They",
+      "were",
+      "playing chess",
+      "when I arrived."
+    ],
+    "answers": [
+      "They were playing chess when I arrived."
+    ],
+    "explanation": {
+      "en": "Use was or were plus an -ing form for an activity in progress at a past moment.",
+      "es": "Was o were más -ing describe una acción en curso en un momento pasado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-005",
+    "level": "A2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Travel"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Present Perfect"
+    ],
+    "prompt": "She has never ___ to Rome. (be)",
+    "answers": [
+      "been"
+    ],
+    "explanation": {
+      "en": "Use have or has plus a past participle to connect past events to now.",
+      "es": "Have o has más participio conecta el pasado con el presente."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-006",
+    "level": "A2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Geography"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Comparatives and Superlatives"
+    ],
+    "prompt": "The Nile is ___ than this stream. (long)",
+    "answers": [
+      "longer"
+    ],
+    "explanation": {
+      "en": "Use -er or more to compare two things and the -est or the most to rank a group. Good becomes better and best.",
+      "es": "Usa -er o more para comparar y the más superlativo para destacar dentro de un grupo. Good cambia a better y best."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-007",
+    "level": "A2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Comparatives and Superlatives"
+    ],
+    "prompt": "This is the ___ bag in the shop. (cheap)",
+    "answers": [
+      "cheapest"
+    ],
+    "explanation": {
+      "en": "Use -er or more to compare two things and the -est or the most to rank a group. Good becomes better and best.",
+      "es": "Usa -er o more para comparar y the más superlativo para destacar dentro de un grupo. Good cambia a better y best."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-008",
+    "level": "A2",
+    "type": "Multiple Choice",
+    "topics": [
+      "Travel"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Future Forms"
+    ],
+    "prompt": "I'm going ___ visit Oslo next week.",
+    "options": [
+      {
+        "id": "a",
+        "text": "to"
+      },
+      {
+        "id": "b",
+        "text": "at"
+      },
+      {
+        "id": "c",
+        "text": "for"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use be going to for intentions or present evidence and the present progressive for arrangements.",
+      "es": "Be going to expresa intención o evidencia actual. El presente continuo indica planes acordados."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-009",
+    "level": "A2",
+    "type": "Multiple Choice",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Simple Future"
+    ],
+    "prompt": "The phone is ringing. I'll ___ it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "answer"
+      },
+      {
+        "id": "b",
+        "text": "answered"
+      },
+      {
+        "id": "c",
+        "text": "answering"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use will plus the base verb for spontaneous decisions, offers and predictions.",
+      "es": "Will más verbo base expresa decisiones espontáneas, ofrecimientos y predicciones."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-010",
+    "level": "A2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Prepositions"
+    ],
+    "prompt": "Our exam is ___ Tuesday. (at, on or in)",
+    "answers": [
+      "on"
+    ],
+    "explanation": {
+      "en": "A preposition relates words. Use at for clock times, on for days and in for months. Learn verb combinations together. Follow prepositions with nouns or -ing forms.",
+      "es": "Las preposiciones relacionan palabras. Usa at con horas, on con días e in con meses. Tras preposición usa sustantivo o forma en -ing."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-011",
+    "level": "A2",
+    "type": "Multiple Choice",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Quantifiers"
+    ],
+    "prompt": "How ___ chairs are there?",
+    "options": [
+      {
+        "id": "a",
+        "text": "many"
+      },
+      {
+        "id": "b",
+        "text": "much"
+      },
+      {
+        "id": "c",
+        "text": "little"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use many, few and fewer with plural count nouns. Use much, little and less with uncountable quantities.",
+      "es": "Many, few y fewer acompañan plurales contables. Much, little y less expresan cantidades incontables."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-012",
+    "level": "A2",
+    "type": "Error Correction",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Modal Verbs"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: You must to bring a pencil.",
+    "answers": [
+      "You must bring a pencil."
+    ],
+    "explanation": {
+      "en": "A core modal takes a base verb. Must expresses obligation, might possibility and should advice. Modal plus have and participle looks back.",
+      "es": "Los modales llevan verbo base. Must indica obligación, might posibilidad y should consejo. Con have y participio se refieren al pasado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-013",
+    "level": "A2",
+    "type": "True or False",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Written Phonetics Theory"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phonetics Theory"
+    ],
+    "prompt": "The TH in “this” is voiced.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "This starts with voiced TH, similar to the soft d between vowels in Spanish cada. Thin starts with voiceless TH.",
+      "es": "This empieza con TH sonora, parecida a la d suave de cada. Thin empieza con TH sorda."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-014",
+    "level": "A2",
+    "type": "True or False",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Written Phonetics Theory"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phonetics Theory"
+    ],
+    "prompt": "The ending in “wanted” adds a syllable.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Want ends in a t sound. After t or d, the regular past ending adds a syllable, so wanted has two.",
+      "es": "Want termina en sonido t. Después de t o d, la terminación regular agrega una sílaba. Wanted tiene dos."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-015",
+    "level": "A2",
+    "type": "Error Correction",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Irregular Past Participles"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: He has ate breakfast.",
+    "answers": [
+      "He has eaten breakfast."
+    ],
+    "explanation": {
+      "en": "Learn irregular verb forms in sets. Use the participle after perfect have or passive be.",
+      "es": "Aprende series de formas irregulares. Usa el participio después de have perfecto o be pasivo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a2-016",
+    "level": "A2",
+    "topics": [
+      "Travel"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "a2-a-different-route",
+    "prompt": "Why did Ben take the ferry?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The bridge was closed"
+      },
+      {
+        "id": "b",
+        "text": "He missed a flight"
+      },
+      {
+        "id": "c",
+        "text": "The train was full"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "So links the closure and his decision.",
+      "es": "So conecta el cierre con su decisión."
+    }
+  },
+  {
+    "id": "a2-017",
+    "level": "A2",
+    "topics": [
+      "Travel"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "a2-a-different-route",
+    "prompt": "What did Ben enjoy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The scenery"
+      },
+      {
+        "id": "b",
+        "text": "The delay"
+      },
+      {
+        "id": "c",
+        "text": "The traffic"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The hills are part of the scenery.",
+      "es": "Las colinas forman parte del paisaje."
+    }
+  },
+  {
+    "id": "a2-018",
+    "level": "A2",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "a2-garden-club",
+    "prompt": "What is the writer doing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inviting volunteers"
+      },
+      {
+        "id": "b",
+        "text": "Selling tools"
+      },
+      {
+        "id": "c",
+        "text": "Closing a club"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Come and bring are instructions for volunteers.",
+      "es": "Come y bring indican cómo participar."
+    }
+  },
+  {
+    "id": "a2-019",
+    "level": "A2",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "a2-garden-club",
+    "prompt": "What does “enough” mean here?",
+    "options": [
+      {
+        "id": "a",
+        "text": "As many as needed"
+      },
+      {
+        "id": "b",
+        "text": "Too few"
+      },
+      {
+        "id": "c",
+        "text": "Only broken ones"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Everyone can use a tool.",
+      "es": "Hay herramientas para todos."
+    }
+  },
+  {
+    "id": "a2-020",
+    "level": "A2",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Writing"
+    ],
+    "type": "Guided Writing",
+    "register": "Informal",
+    "grammarFocus": [
+      "Simple Past"
+    ],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "prompt": "Send a friend a message about yesterday and mention how you felt.",
+    "model": "I visited my cousins yesterday. We played cards and I felt really happy.",
+    "length": "10–25 words",
+    "criteria": [
+      "Mention a finished activity.",
+      "Include a feeling.",
+      "Check punctuation and spelling."
+    ],
+    "explanation": {
+      "en": "Visited is regular and felt is irregular.",
+      "es": "Visited es regular y felt es irregular."
+    }
+  }
+]

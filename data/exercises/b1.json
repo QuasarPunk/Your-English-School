@@ -1,0 +1,832 @@
+[
+  {
+    "id": "b1-001",
+    "level": "B1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Present Perfect Progressive"
+    ],
+    "prompt": "The team has been ___ the robot for hours. (test)",
+    "answers": [
+      "testing"
+    ],
+    "explanation": {
+      "en": "Use have or has been plus -ing to stress the duration of an ongoing or recent activity.",
+      "es": "Have o has been más -ing destaca la duración de una actividad en curso o reciente."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-002",
+    "level": "B1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Present Perfect"
+    ],
+    "prompt": "I ___ here since 2020 and still work here. (work, present perfect simple)",
+    "answers": [
+      "have worked",
+      "'ve worked"
+    ],
+    "explanation": {
+      "en": "Use have or has plus a past participle to connect past events to now.",
+      "es": "Have o has más participio conecta el pasado con el presente."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-003",
+    "level": "B1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Travel"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Past Perfect"
+    ],
+    "prompt": "By the time we arrived, the last bus ___ already left. (past perfect)",
+    "answers": [
+      "had"
+    ],
+    "explanation": {
+      "en": "Use had plus a participle to look back from a later past point.",
+      "es": "Had más participio sitúa un hecho antes de otro momento pasado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-004",
+    "level": "B1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "If I ___ more time, I would apply. (have)",
+    "answers": [
+      "had"
+    ],
+    "explanation": {
+      "en": "For an unlikely present or future situation, use if plus past form and would plus base verb. For an unreal past, use had plus participle and would have plus participle.",
+      "es": "Para hipótesis presentes usa if más pasado y would más verbo base. Para un pasado irreal usa had más participio y would have más participio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-005",
+    "level": "B1",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "Build a sentence starting with “If we lived closer,”.",
+    "parts": [
+      "If we lived closer,",
+      "we would",
+      "cycle",
+      "to work."
+    ],
+    "answers": [
+      "If we lived closer, we would cycle to work."
+    ],
+    "explanation": {
+      "en": "For an unlikely present or future situation, use if plus past form and would plus base verb. For an unreal past, use had plus participle and would have plus participle.",
+      "es": "Para hipótesis presentes usa if más pasado y would más verbo base. Para un pasado irreal usa had más participio y would have más participio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-006",
+    "level": "B1",
+    "type": "True or False",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "In a second conditional, the modal “would” normally goes in the result clause.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "For an unlikely present or future situation, use if plus past form and would plus base verb. For an unreal past, use had plus participle and would have plus participle.",
+      "es": "Para hipótesis presentes usa if más pasado y would más verbo base. Para un pasado irreal usa had más participio y would have más participio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-007",
+    "level": "B1",
+    "type": "Error Correction",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Passive Voice"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: The first prototype was build in May.",
+    "answers": [
+      "The first prototype was built in May."
+    ],
+    "explanation": {
+      "en": "Use a form of be plus the past participle to focus on what receives the action. Mark tense on be.",
+      "es": "Usa be conjugado más participio para destacar lo que recibe la acción. El tiempo se marca en be."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-008",
+    "level": "B1",
+    "type": "Error Correction",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Reported Speech"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: She asked where was the lab.",
+    "answers": [
+      "She asked where the lab was."
+    ],
+    "explanation": {
+      "en": "Report speech from a new viewpoint. After a past reporting verb, a present often shifts to past. Use statement order in indirect questions.",
+      "es": "Al informar desde otra perspectiva, el presente suele pasar al pasado. Las preguntas indirectas conservan el orden declarativo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-009",
+    "level": "B1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Relative Clauses"
+    ],
+    "prompt": "My tutor, ___ lives nearby, teaches art.",
+    "options": [
+      {
+        "id": "a",
+        "text": "who"
+      },
+      {
+        "id": "b",
+        "text": "which"
+      },
+      {
+        "id": "c",
+        "text": "whose"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use who for people, which for things and whose for possession. After a fronted preposition use whom for people. Extra information takes commas.",
+      "es": "Usa who para personas, which para cosas y whose para posesión. Tras preposición antepuesta usa whom para personas. La información adicional va entre comas."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-010",
+    "level": "B1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Connectors"
+    ],
+    "prompt": "___ the rain, we collected samples.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Despite"
+      },
+      {
+        "id": "b",
+        "text": "Although"
+      },
+      {
+        "id": "c",
+        "text": "Because"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Choose a connector for the logical link. Although introduces a contrasting clause. Despite takes a noun or -ing form.",
+      "es": "Elige según la relación lógica. Although introduce una oración de contraste. Despite lleva sustantivo o forma en -ing."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-011",
+    "level": "B1",
+    "type": "Error Correction",
+    "topics": [
+      "Technology"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phrasal Verbs"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: Turn off it before leaving.",
+    "answers": [
+      "Turn it off before leaving."
+    ],
+    "explanation": {
+      "en": "Learn a verb and its particle as a unit. Put a pronoun between the parts of a separable phrasal verb.",
+      "es": "Aprende verbo y partícula juntos. En verbos separables el pronombre se coloca entre ambos."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-012",
+    "level": "B1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Irregular Past Participles"
+    ],
+    "prompt": "Have you ever ___ a formal report? (write)",
+    "answers": [
+      "written"
+    ],
+    "explanation": {
+      "en": "Learn irregular verb forms in sets. Use the participle after perfect have or passive be.",
+      "es": "Aprende series de formas irregulares. Usa el participio después de have perfecto o be pasivo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-013",
+    "level": "B1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Auxiliary Verbs"
+    ],
+    "prompt": "___ Kim call yesterday?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Did"
+      },
+      {
+        "id": "b",
+        "text": "Does"
+      },
+      {
+        "id": "c",
+        "text": "Has"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use do, does or did to form simple questions and negatives with ordinary verbs. Move an existing auxiliary before the subject in direct questions.",
+      "es": "Usa do, does o did en preguntas y negaciones simples con verbos comunes. En preguntas directas antepón el auxiliar existente."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-014",
+    "level": "B1",
+    "type": "True or False",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Written Phonetics Theory"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phonetics Theory"
+    ],
+    "prompt": "The last sound of “washed” is the same as the last sound of “cat”.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Wash ends in a voiceless sh sound. The ending therefore sounds like t, just as at the end of cat.",
+      "es": "Wash termina en el sonido sordo de sh. La terminación suena como la t final de cat."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-015",
+    "level": "B1",
+    "type": "True or False",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Written Phonetics Theory"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phonetics Theory"
+    ],
+    "prompt": "The TH sounds in “thin” and “this” have identical voicing.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "answers": [
+      "b"
+    ],
+    "explanation": {
+      "en": "The TH in thin has no vocal fold vibration. The TH in this has vibration, like the soft d in cada.",
+      "es": "La TH de thin se produce sin vibración de las cuerdas vocales. En this vibran, como en la d suave de cada."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-016",
+    "level": "B1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Geography"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Comparatives and Superlatives"
+    ],
+    "prompt": "Of all three routes, this is the ___. (good)",
+    "answers": [
+      "best"
+    ],
+    "explanation": {
+      "en": "Use -er or more to compare two things and the -est or the most to rank a group. Good becomes better and best.",
+      "es": "Usa -er o more para comparar y the más superlativo para destacar dentro de un grupo. Good cambia a better y best."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-017",
+    "level": "B1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Past Progressive"
+    ],
+    "prompt": "What ___ you doing when I called? (be)",
+    "answers": [
+      "were"
+    ],
+    "explanation": {
+      "en": "Use was or were plus an -ing form for an activity in progress at a past moment.",
+      "es": "Was o were más -ing describe una acción en curso en un momento pasado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-018",
+    "level": "B1",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Travel"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Future Forms"
+    ],
+    "prompt": "Build a sentence starting with “We're”.",
+    "parts": [
+      "We're",
+      "flying",
+      "to Dublin",
+      "tomorrow."
+    ],
+    "answers": [
+      "We're flying to Dublin tomorrow."
+    ],
+    "explanation": {
+      "en": "Use be going to for intentions or present evidence and the present progressive for arrangements.",
+      "es": "Be going to expresa intención o evidencia actual. El presente continuo indica planes acordados."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-019",
+    "level": "B1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Word Formation"
+    ],
+    "prompt": "We need a final ___ today. (decide)",
+    "answers": [
+      "decision"
+    ],
+    "explanation": {
+      "en": "Choose the word class required by the sentence. A suffix can turn a verb into a noun or an adjective into an adverb.",
+      "es": "Elige la categoría que exige la oración. Un sufijo puede formar un sustantivo o un adverbio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-020",
+    "level": "B1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Modal Verbs"
+    ],
+    "prompt": "Which phrase expresses advice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "You should rest"
+      },
+      {
+        "id": "b",
+        "text": "You must rest"
+      },
+      {
+        "id": "c",
+        "text": "You might be resting"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "A core modal takes a base verb. Must expresses obligation, might possibility and should advice. Modal plus have and participle looks back.",
+      "es": "Los modales llevan verbo base. Must indica obligación, might posibilidad y should consejo. Con have y participio se refieren al pasado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "b1-021",
+    "level": "B1",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "b1-a-careful-machine",
+    "prompt": "What was the main improvement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gentler handling"
+      },
+      {
+        "id": "b",
+        "text": "Faster movement"
+      },
+      {
+        "id": "c",
+        "text": "Better vision"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Less pressure protected the cups.",
+      "es": "La menor presión protegió los vasos."
+    }
+  },
+  {
+    "id": "b1-022",
+    "level": "B1",
+    "topics": [
+      "Robotics and Computing"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "b1-a-careful-machine",
+    "prompt": "What does “intact” suggest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Undamaged"
+      },
+      {
+        "id": "b",
+        "text": "Empty"
+      },
+      {
+        "id": "c",
+        "text": "Expensive"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The change prevents damage.",
+      "es": "El ajuste evita daños."
+    }
+  },
+  {
+    "id": "b1-023",
+    "level": "B1",
+    "topics": [
+      "History"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "b1-local-memories",
+    "prompt": "Why check opening dates?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To estimate when photos were taken"
+      },
+      {
+        "id": "b",
+        "text": "To advertise shops"
+      },
+      {
+        "id": "c",
+        "text": "To repair cameras"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "A photo showing a shop cannot predate its opening if it is already trading.",
+      "es": "Un comercio en actividad permite estimar la fecha más temprana."
+    }
+  },
+  {
+    "id": "b1-024",
+    "level": "B1",
+    "topics": [
+      "History"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "b1-local-memories",
+    "prompt": "What quality does the staff show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Care with evidence"
+      },
+      {
+        "id": "b",
+        "text": "Impatience with residents"
+      },
+      {
+        "id": "c",
+        "text": "Interest in profit"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "They seek clues before assigning dates.",
+      "es": "Buscan indicios antes de asignar fechas."
+    }
+  },
+  {
+    "id": "b1-025",
+    "level": "B1",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Writing"
+    ],
+    "type": "Guided Writing",
+    "register": "Neutral",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "prompt": "Tell a classmate what you would change about school if you were the head teacher.",
+    "model": "If I were the head teacher, I would make lunch breaks longer. Students would have more time to relax together.",
+    "length": "20–40 words",
+    "criteria": [
+      "State an imaginary condition.",
+      "Explain one benefit.",
+      "Check punctuation and spelling."
+    ],
+    "explanation": {
+      "en": "Were introduces an imagined role.",
+      "es": "Were introduce un rol hipotético."
+    }
+  }
+]

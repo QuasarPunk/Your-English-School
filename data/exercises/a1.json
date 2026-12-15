@@ -1,0 +1,703 @@
+[
+  {
+    "id": "a1-001",
+    "level": "A1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Simple Present"
+    ],
+    "prompt": "Maya ___ the bus every day.",
+    "options": [
+      {
+        "id": "a",
+        "text": "takes"
+      },
+      {
+        "id": "b",
+        "text": "take"
+      },
+      {
+        "id": "c",
+        "text": "taking"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use the base verb for routines. Add -s or -es for he, she and it.",
+      "es": "Para rutinas, añade -s o -es en tercera persona singular."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-002",
+    "level": "A1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Simple Present"
+    ],
+    "prompt": "Our teacher ___ English on Mondays.",
+    "options": [
+      {
+        "id": "a",
+        "text": "teaches"
+      },
+      {
+        "id": "b",
+        "text": "teach"
+      },
+      {
+        "id": "c",
+        "text": "teaching"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use the base verb for routines. Add -s or -es for he, she and it.",
+      "es": "Para rutinas, añade -s o -es en tercera persona singular."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-003",
+    "level": "A1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Auxiliary Verbs"
+    ],
+    "prompt": "___ your parents work here?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do"
+      },
+      {
+        "id": "b",
+        "text": "Does"
+      },
+      {
+        "id": "c",
+        "text": "Is"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use do, does or did to form simple questions and negatives with ordinary verbs. Move an existing auxiliary before the subject in direct questions.",
+      "es": "Usa do, does o did en preguntas y negaciones simples con verbos comunes. En preguntas directas antepón el auxiliar existente."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-004",
+    "level": "A1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Articles and Determiners"
+    ],
+    "prompt": "I have ___ apple. (a or an)",
+    "answers": [
+      "an"
+    ],
+    "explanation": {
+      "en": "Use a before a consonant sound and an before a vowel sound for one unspecified countable item. The points to an identifiable referent.",
+      "es": "Usa a ante sonido consonántico y an ante sonido vocálico para un elemento contable indefinido. The identifica un referente conocido."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-005",
+    "level": "A1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Prepositions"
+    ],
+    "prompt": "Class starts ___ nine. (at, on or in)",
+    "answers": [
+      "at"
+    ],
+    "explanation": {
+      "en": "A preposition relates words. Use at for clock times, on for days and in for months. Learn verb combinations together. Follow prepositions with nouns or -ing forms.",
+      "es": "Las preposiciones relacionan palabras. Usa at con horas, on con días e in con meses. Tras preposición usa sustantivo o forma en -ing."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-006",
+    "level": "A1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Present Progressive"
+    ],
+    "prompt": "Look! The baby ___ sleeping. (be)",
+    "answers": [
+      "is"
+    ],
+    "explanation": {
+      "en": "Use am, is or are plus an -ing form for an action in progress now.",
+      "es": "Usa am, is o are más verbo en -ing para acciones en curso."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-007",
+    "level": "A1",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Present Progressive"
+    ],
+    "prompt": "Build a sentence starting with “We”.",
+    "parts": [
+      "We",
+      "are",
+      "eating",
+      "lunch."
+    ],
+    "answers": [
+      "We are eating lunch."
+    ],
+    "explanation": {
+      "en": "Use am, is or are plus an -ing form for an action in progress now.",
+      "es": "Usa am, is o are más verbo en -ing para acciones en curso."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-008",
+    "level": "A1",
+    "type": "Error Correction",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Simple Present"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: My brother play tennis.",
+    "answers": [
+      "My brother plays tennis."
+    ],
+    "explanation": {
+      "en": "Use the base verb for routines. Add -s or -es for he, she and it.",
+      "es": "Para rutinas, añade -s o -es en tercera persona singular."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-009",
+    "level": "A1",
+    "type": "Error Correction",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Auxiliary Verbs"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: Does Sam likes school?",
+    "answers": [
+      "Does Sam like school?"
+    ],
+    "explanation": {
+      "en": "Use do, does or did to form simple questions and negatives with ordinary verbs. Move an existing auxiliary before the subject in direct questions.",
+      "es": "Usa do, does o did en preguntas y negaciones simples con verbos comunes. En preguntas directas antepón el auxiliar existente."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-010",
+    "level": "A1",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Travel"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Simple Past"
+    ],
+    "prompt": "Yesterday we ___ to Lima. (go)",
+    "answers": [
+      "went"
+    ],
+    "explanation": {
+      "en": "Use the past form for completed events at a finished time. After did, use the base form.",
+      "es": "Usa el pasado para hechos terminados. Después de did va la forma base."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-011",
+    "level": "A1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Simple Past"
+    ],
+    "prompt": "I ___ my friend yesterday.",
+    "options": [
+      {
+        "id": "a",
+        "text": "saw"
+      },
+      {
+        "id": "b",
+        "text": "see"
+      },
+      {
+        "id": "c",
+        "text": "seeing"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use the past form for completed events at a finished time. After did, use the base form.",
+      "es": "Usa el pasado para hechos terminados. Después de did va la forma base."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-012",
+    "level": "A1",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Simple Future"
+    ],
+    "prompt": "Build a sentence starting with “I'll”.",
+    "parts": [
+      "I'll",
+      "open",
+      "the window."
+    ],
+    "answers": [
+      "I'll open the window."
+    ],
+    "explanation": {
+      "en": "Use will plus the base verb for spontaneous decisions, offers and predictions.",
+      "es": "Will más verbo base expresa decisiones espontáneas, ofrecimientos y predicciones."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-013",
+    "level": "A1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Quantifiers"
+    ],
+    "prompt": "How ___ water do you need?",
+    "options": [
+      {
+        "id": "a",
+        "text": "much"
+      },
+      {
+        "id": "b",
+        "text": "many"
+      },
+      {
+        "id": "c",
+        "text": "few"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use many, few and fewer with plural count nouns. Use much, little and less with uncountable quantities.",
+      "es": "Many, few y fewer acompañan plurales contables. Much, little y less expresan cantidades incontables."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-014",
+    "level": "A1",
+    "type": "True or False",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Written Phonetics Theory"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Phonetics Theory"
+    ],
+    "prompt": "The first sound in “see” is voiceless.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Say the first sound of see in isolation. Air passes through a narrow gap without vocal fold vibration.",
+      "es": "Al aislar el primer sonido de see, el aire pasa por una abertura estrecha sin vibración de las cuerdas vocales."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-015",
+    "level": "A1",
+    "type": "Multiple Choice",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Informal",
+    "grammarFocus": [
+      "Modal Verbs"
+    ],
+    "prompt": "Can you ___ me?",
+    "options": [
+      {
+        "id": "a",
+        "text": "help"
+      },
+      {
+        "id": "b",
+        "text": "helps"
+      },
+      {
+        "id": "c",
+        "text": "to help"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "A core modal takes a base verb. Must expresses obligation, might possibility and should advice. Modal plus have and participle looks back.",
+      "es": "Los modales llevan verbo base. Must indica obligación, might posibilidad y should consejo. Con have y participio se refieren al pasado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "a1-016",
+    "level": "A1",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Informal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "a1-market-day",
+    "prompt": "Who buys bread?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dad"
+      },
+      {
+        "id": "b",
+        "text": "Luz"
+      },
+      {
+        "id": "c",
+        "text": "Mum"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "He refers to Dad.",
+      "es": "He se refiere al papá."
+    }
+  },
+  {
+    "id": "a1-017",
+    "level": "A1",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Informal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "a1-market-day",
+    "prompt": "How does Luz get to the market?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On foot"
+      },
+      {
+        "id": "b",
+        "text": "By car"
+      },
+      {
+        "id": "c",
+        "text": "By bus"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Walk means travel on foot.",
+      "es": "Walk significa ir a pie."
+    }
+  },
+  {
+    "id": "a1-018",
+    "level": "A1",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "a1-our-class",
+    "prompt": "What is the text about?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A lesson"
+      },
+      {
+        "id": "b",
+        "text": "A holiday"
+      },
+      {
+        "id": "c",
+        "text": "A family"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Both activities take place in class.",
+      "es": "Ambas actividades ocurren en clase."
+    }
+  },
+  {
+    "id": "a1-019",
+    "level": "A1",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Neutral",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "a1-our-class",
+    "prompt": "Where do the pictures go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the wall"
+      },
+      {
+        "id": "b",
+        "text": "In a bag"
+      },
+      {
+        "id": "c",
+        "text": "On a bus"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The last sentence gives the location.",
+      "es": "La última frase indica el lugar."
+    }
+  },
+  {
+    "id": "a1-020",
+    "level": "A1",
+    "topics": [
+      "Everyday Life"
+    ],
+    "skills": [
+      "Writing"
+    ],
+    "type": "Guided Writing",
+    "register": "Informal",
+    "grammarFocus": [
+      "Simple Present"
+    ],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "prompt": "Tell a friend about two morning habits.",
+    "model": "I get up at seven. I have tea and walk to school.",
+    "length": "10–25 words",
+    "criteria": [
+      "Name two routines.",
+      "Use the simple present.",
+      "Check punctuation and spelling."
+    ],
+    "explanation": {
+      "en": "Use base verbs after I.",
+      "es": "Usa verbos en forma base después de I."
+    }
+  }
+]

@@ -1,0 +1,859 @@
+[
+  {
+    "id": "c2-001",
+    "level": "C2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Little ___ the critic realise how influential the essay would become. (simple past)",
+    "answers": [
+      "did"
+    ],
+    "explanation": {
+      "en": "A negative or restrictive phrase placed first for emphasis often triggers auxiliary–subject inversion in the main clause.",
+      "es": "Una expresión negativa o restrictiva al inicio suele exigir inversión de auxiliar y sujeto en la principal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-002",
+    "level": "C2",
+    "type": "Sentence Ordering",
+    "topics": [
+      "History"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Build a sentence starting with “Only by cross-checking the ledgers”.",
+    "parts": [
+      "Only by cross-checking the ledgers",
+      "could historians",
+      "reconstruct",
+      "the transaction."
+    ],
+    "answers": [
+      "Only by cross-checking the ledgers could historians reconstruct the transaction."
+    ],
+    "explanation": {
+      "en": "A negative or restrictive phrase placed first for emphasis often triggers auxiliary–subject inversion in the main clause.",
+      "es": "Una expresión negativa o restrictiva al inicio suele exigir inversión de auxiliar y sujeto en la principal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-003",
+    "level": "C2",
+    "type": "Error Correction",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Correct only the error. Keep the original wording: At no point the board did concede liability.",
+    "answers": [
+      "At no point did the board concede liability."
+    ],
+    "explanation": {
+      "en": "A negative or restrictive phrase placed first for emphasis often triggers auxiliary–subject inversion in the main clause.",
+      "es": "Una expresión negativa o restrictiva al inicio suele exigir inversión de auxiliar y sujeto en la principal."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-004",
+    "level": "C2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Science"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "Had it not been for the control group, the error ___ unnoticed. (go, might, past counterfactual)",
+    "answers": [
+      "might have gone"
+    ],
+    "explanation": {
+      "en": "Had it not been for is an inverted past condition. Might have gone expresses a possible unrealised outcome.",
+      "es": "Had it not been for introduce una condición pasada invertida. Might have gone indica un posible resultado que no se concretó."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-005",
+    "level": "C2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Society and Culture"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Conditionals"
+    ],
+    "prompt": "Were it not for the grant, the theatre ___ now. (close, would, progressive)",
+    "answers": [
+      "would be closing"
+    ],
+    "explanation": {
+      "en": "Were it not for means if it were not for. Would be closing describes the imagined process in progress now.",
+      "es": "Were it not for equivale a if it were not for. Would be closing describe el proceso hipotético en curso ahora."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-006",
+    "level": "C2",
+    "type": "Multiple Choice",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Connectors"
+    ],
+    "prompt": "___ compelling the argument may seem, its premise is flawed.",
+    "options": [
+      {
+        "id": "a",
+        "text": "However"
+      },
+      {
+        "id": "b",
+        "text": "Despite"
+      },
+      {
+        "id": "c",
+        "text": "Although"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "However plus adjective introduces concession regardless of degree.",
+      "es": "However más adjetivo introduce concesión sin importar el grado."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-007",
+    "level": "C2",
+    "type": "Multiple Choice",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Connectors"
+    ],
+    "prompt": "The board accepted the proposal, ___ with considerable reluctance.",
+    "options": [
+      {
+        "id": "a",
+        "text": "albeit"
+      },
+      {
+        "id": "b",
+        "text": "despite"
+      },
+      {
+        "id": "c",
+        "text": "whereas"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Albeit can introduce a reduced concessive phrase meaning although.",
+      "es": "Albeit permite una concesión abreviada equivalente a aunque."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-008",
+    "level": "C2",
+    "type": "Multiple Choice",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Relative Clauses"
+    ],
+    "prompt": "The essay invokes three principles, none of ___ is defined.",
+    "options": [
+      {
+        "id": "a",
+        "text": "which"
+      },
+      {
+        "id": "b",
+        "text": "that"
+      },
+      {
+        "id": "c",
+        "text": "what"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Of which refers back to the principles after a quantifier.",
+      "es": "Of which retoma los principios después de un cuantificador."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-009",
+    "level": "C2",
+    "type": "Multiple Choice",
+    "topics": [
+      "History"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Relative Clauses"
+    ],
+    "prompt": "The witnesses, two of ___ later recanted, remained anonymous.",
+    "options": [
+      {
+        "id": "a",
+        "text": "whom"
+      },
+      {
+        "id": "b",
+        "text": "who"
+      },
+      {
+        "id": "c",
+        "text": "whose"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Use who for people, which for things and whose for possession. After a fronted preposition use whom for people. Extra information takes commas.",
+      "es": "Usa who para personas, which para cosas y whose para posesión. Tras preposición antepuesta usa whom para personas. La información adicional va entre comas."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-010",
+    "level": "C2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Word Formation"
+    ],
+    "prompt": "The narrator’s apparent ___ conceals a strong bias. (impartial)",
+    "answers": [
+      "impartiality"
+    ],
+    "explanation": {
+      "en": "Choose the word class required by the sentence. A suffix can turn a verb into a noun or an adjective into an adverb.",
+      "es": "Elige la categoría que exige la oración. Un sufijo puede formar un sustantivo o un adverbio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-011",
+    "level": "C2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Science"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Word Formation"
+    ],
+    "prompt": "The committee questioned the ___ of the results. (reproduce, noun meaning ability to repeat)",
+    "answers": [
+      "reproducibility"
+    ],
+    "explanation": {
+      "en": "Reproducibility names the property of obtaining consistent results when a procedure is repeated.",
+      "es": "Reproducibility designa la propiedad de obtener resultados consistentes al repetir un procedimiento."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-012",
+    "level": "C2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Word Formation"
+    ],
+    "prompt": "The contract was worded ___ to allow several interpretations. (ambiguous)",
+    "answers": [
+      "ambiguously"
+    ],
+    "explanation": {
+      "en": "Choose the word class required by the sentence. A suffix can turn a verb into a noun or an adjective into an adverb.",
+      "es": "Elige la categoría que exige la oración. Un sufijo puede formar un sustantivo o un adverbio."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-013",
+    "level": "C2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "History"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Passive Voice"
+    ],
+    "prompt": "The charter is thought ___ altered before the vote. (perfect passive infinitive of be used as auxiliary)",
+    "answers": [
+      "to have been"
+    ],
+    "explanation": {
+      "en": "To have been altered marks an earlier passive event.",
+      "es": "To have been altered señala un hecho pasivo anterior."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-014",
+    "level": "C2",
+    "type": "Multiple Choice",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Modal Verbs"
+    ],
+    "prompt": "Which reading of “He may well have known” is most defensible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "His knowledge is quite plausible"
+      },
+      {
+        "id": "b",
+        "text": "His ignorance is certain"
+      },
+      {
+        "id": "c",
+        "text": "He was permitted to learn"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "May well strengthens a possibility without making it certain.",
+      "es": "May well refuerza una posibilidad sin convertirla en certeza."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-015",
+    "level": "C2",
+    "type": "Multiple Choice",
+    "topics": [
+      "Business and Careers"
+    ],
+    "skills": [
+      "Vocabulary"
+    ],
+    "register": "Formal",
+    "grammarFocus": [
+      "Phrasal Verbs"
+    ],
+    "prompt": "The revised forecast ___ the director’s initial misgivings. (confirmed)",
+    "options": [
+      {
+        "id": "a",
+        "text": "bore out"
+      },
+      {
+        "id": "b",
+        "text": "put off"
+      },
+      {
+        "id": "c",
+        "text": "turned down"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Bear out means corroborate. Its past form is bore out.",
+      "es": "Bear out significa corroborar. Su pasado es bore out."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-016",
+    "level": "C2",
+    "type": "Fill in the Blank",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Prepositions"
+    ],
+    "prompt": "The argument hinges ___ a distinction the author never makes. (on, for or to)",
+    "answers": [
+      "on"
+    ],
+    "explanation": {
+      "en": "Hinge on means depend critically on.",
+      "es": "Hinge on significa depender de manera decisiva de algo."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-017",
+    "level": "C2",
+    "type": "Sentence Ordering",
+    "topics": [
+      "Society and Culture"
+    ],
+    "skills": [
+      "Grammar"
+    ],
+    "register": "Neutral",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "prompt": "Build a sentence starting with “So persuasive”.",
+    "parts": [
+      "So persuasive",
+      "was her testimony",
+      "that the committee",
+      "reopened the inquiry."
+    ],
+    "answers": [
+      "So persuasive was her testimony that the committee reopened the inquiry."
+    ],
+    "explanation": {
+      "en": "Fronting so plus an adjective for emphasis can invert be and the subject before a that clause.",
+      "es": "Anteponer so y un adjetivo para enfatizar permite invertir be y el sujeto antes de la oración con that."
+    },
+    "review": {
+      "status": "draft",
+      "revision": 1
+    }
+  },
+  {
+    "id": "c2-018",
+    "level": "C2",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c2-footnotes-to-silence",
+    "prompt": "What is the central tension?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Textual purity versus evidence of reception"
+      },
+      {
+        "id": "b",
+        "text": "Accuracy versus printing costs"
+      },
+      {
+        "id": "c",
+        "text": "Fiction versus autobiography"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "Clean pages remove traces of how people read.",
+      "es": "La limpieza borra huellas de la recepción de la obra."
+    }
+  },
+  {
+    "id": "c2-019",
+    "level": "C2",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c2-footnotes-to-silence",
+    "prompt": "What does “rather profitably” imply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intellectual gain from questioning the edition"
+      },
+      {
+        "id": "b",
+        "text": "Higher royalties"
+      },
+      {
+        "id": "c",
+        "text": "Lower costs"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The proposed complication would deepen interpretation.",
+      "es": "La complicación enriquecería la interpretación."
+    }
+  },
+  {
+    "id": "c2-020",
+    "level": "C2",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c2-footnotes-to-silence",
+    "prompt": "How is the editor’s triumph presented?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With restrained irony"
+      },
+      {
+        "id": "b",
+        "text": "With unreserved approval"
+      },
+      {
+        "id": "c",
+        "text": "With open fury"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The initial courtesy gives way to a subtle challenge.",
+      "es": "La cortesía inicial da paso a un cuestionamiento sutil."
+    }
+  },
+  {
+    "id": "c2-021",
+    "level": "C2",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c2-the-baseline",
+    "prompt": "What methodological risk is identified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Equating omissions with historical absence"
+      },
+      {
+        "id": "b",
+        "text": "Assuming dredging never occurred"
+      },
+      {
+        "id": "c",
+        "text": "Using too many sediment samples"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The survey selected features relevant to navigation.",
+      "es": "El estudio priorizó rasgos relevantes para la navegación."
+    }
+  },
+  {
+    "id": "c2-022",
+    "level": "C2",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c2-the-baseline",
+    "prompt": "Why call sediment a witness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It may preserve independent evidence"
+      },
+      {
+        "id": "b",
+        "text": "It authored the survey"
+      },
+      {
+        "id": "c",
+        "text": "It prevents all erosion"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The metaphor gives physical traces an evidential role.",
+      "es": "La metáfora presenta rastros físicos como pruebas."
+    }
+  },
+  {
+    "id": "c2-023",
+    "level": "C2",
+    "topics": [
+      "Nature and Environment"
+    ],
+    "skills": [
+      "Reading Comprehension"
+    ],
+    "type": "Multiple Choice",
+    "register": "Formal",
+    "grammarFocus": [],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "readingId": "c2-the-baseline",
+    "prompt": "What does “curious precision” convey?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doubt about a convenient historical boundary"
+      },
+      {
+        "id": "b",
+        "text": "Admiration for exact dating"
+      },
+      {
+        "id": "c",
+        "text": "Confusion about the calendar"
+      }
+    ],
+    "answers": [
+      "a"
+    ],
+    "explanation": {
+      "en": "The date reflects record keeping more clearly than ecological change.",
+      "es": "La fecha refleja el registro documental más que un cambio ecológico."
+    }
+  },
+  {
+    "id": "c2-024",
+    "level": "C2",
+    "topics": [
+      "Literature and Philosophy"
+    ],
+    "skills": [
+      "Writing"
+    ],
+    "type": "Guided Writing",
+    "register": "Formal",
+    "grammarFocus": [
+      "Connectors"
+    ],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "prompt": "Write a miniature editorial defending annotations while conceding one objection.",
+    "model": "Although marginal notes can distract a first-time reader, they also preserve the questions that kept earlier readers awake. A digital edition could offer both experiences by allowing readers to reveal annotations only when curiosity outweighs distraction.",
+    "length": "30–65 words",
+    "criteria": [
+      "Concede a specific objection.",
+      "Propose a solution to the tension.",
+      "Check punctuation and spelling."
+    ],
+    "explanation": {
+      "en": "Although makes room for the opposing view.",
+      "es": "Although permite incorporar la postura contraria."
+    }
+  },
+  {
+    "id": "c2-025",
+    "level": "C2",
+    "topics": [
+      "Education"
+    ],
+    "skills": [
+      "Writing"
+    ],
+    "type": "Guided Writing",
+    "register": "Formal",
+    "grammarFocus": [
+      "Advanced Sentence Structures"
+    ],
+    "review": {
+      "status": "draft",
+      "revision": 1
+    },
+    "prompt": "Explain to a trainee teacher why “Only then did I understand” uses inversion. Contrast ordinary word order.",
+    "model": "The writer places a restrictive expression first to emphasise the turning point. This triggers inversion, so we place did before the subject and keep understand in its base form. Compare the more neutral version, I understood only then.",
+    "length": "30–65 words",
+    "criteria": [
+      "Identify the trigger.",
+      "Provide a neutral paraphrase.",
+      "Check punctuation and spelling."
+    ],
+    "explanation": {
+      "en": "Did carries the tense after fronting.",
+      "es": "Did marca el tiempo tras anteponer la expresión."
+    }
+  }
+]
